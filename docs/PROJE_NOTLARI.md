@@ -1,3 +1,6 @@
+> **Not:** Bu dosya projenin ayrıntılı teknik notlarıdır. Güncel ve kısa tanıtım
+> için kök dizindeki [README](../README.md) dosyasına bakınız.
+
 # INDOORNAV — Metropol İstanbul Offline Indoor Navigation
 
 Metropol İstanbul AVM (Ataşehir/İstanbul) için **tamamen offline** çalışan, graf
@@ -318,3 +321,14 @@ Bu 5 davranış `test/navigation/navigation_layout_test.dart` ile kilitlendi
 
 Temel prensip: **GERÇEK VERİ + DOĞRU GRAF + ÇALIŞAN OFFLINE NAVİGASYON.**
 Kaynağı doğrulanamayan hiçbir veri veri setine girmez.
+
+---
+
+## Lisans
+
+Bu depo üç katmanlı lisans kullanır: kod **PolyForm Noncommercial 1.0.0**,
+dokümanlar **CC BY-NC-SA 4.0**, üçüncü kişi varlıkları hak sahiplerine aittir.
+Ayrıntı: [LICENSE](../LICENSE) · [NOTICE](../NOTICE.md) · [ASSETS](../ASSETS.md)
+
+Bu bir **ders projesidir** (YAZ305 Mobil Yazılım Geliştirme) — ticari kullanım
+için lisanslanmamıştır.

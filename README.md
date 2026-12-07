@@ -10,7 +10,7 @@ Uçak modunda çalışır: çalışma zamanında **tek bir ağ isteği yoktur**.
 [![Tests](https://img.shields.io/badge/tests-90%2F90%20passing-2ea44f)](#-kalite-güvencesi)
 [![Platform](https://img.shields.io/badge/platform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white)](#-indirme)
 [![Offline](https://img.shields.io/badge/runtime%20network-zero%20requests-1B9C4B)](#-neden-çevrimdışı)
-[![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-orange)](LICENSE)
 [![Release](https://img.shields.io/badge/release-v1.2.1-062A6B)](https://github.com/mehmetefeaytas/indoornav/releases)
 
 <p align="center">
@@ -232,13 +232,32 @@ yani README'deki görseller her zaman güncel koddan gelir.
 
 ## 📄 Lisans ve telif
 
-Kod **MIT** lisanslıdır (bkz. [LICENSE](LICENSE)).
+Bu depo **tek lisans kullanmaz**, üç katmanı ayrı lisanslar:
 
-Kat planları, mağaza adları ve marka logoları **ilgili sahiplerine aittir**; bu depoda
-yalnızca eğitim amaçlı, çevrimdışı bir demo uygulamasında kullanılmaktadır. Ticari
-kullanım için Metropol İstanbul AVM ve marka sahiplerinden izin gerekir.
+| Kapsam | Lisans |
+|---|---|
+| Kaynak kodu (`lib/`, `test/`, `tools/`, `android/`, `ios/`) | **PolyForm Noncommercial 1.0.0** — [LICENSE](LICENSE) |
+| Dokümanlar (rapor, sunum, araştırma notları) | **CC BY-NC-SA 4.0** — [NOTICE.md](NOTICE.md) |
+| Kat planları, mağaza verisi, marka logoları | Üçüncü kişilerin — [ASSETS.md](ASSETS.md) |
+
+**Kod ile neler yapabilirsin?**
+
+- ✅ İncele, öğren, eğitimde kullan, fork'la, kendi ticari olmayan projende kullan
+- ✅ Üniversite / kamu kurumu / STK kullanımı
+- ✅ Değiştir — dağıtırsan aynı lisansla dağıt
+- ❌ Uygulamayı veya türevini **satamazsın**, ticari ürüne gömüp dağıtamazsın
+
+**Neden MIT değil?** Bu bir ders projesi (YAZ305 Mobil Yazılım Geliştirme) ve
+portfolyo çalışması. Kodun okunması ve öğrenilmesi serbest olsun, ama emeğin
+ticari ürüne dönüşüp satılması engellensin istendi. PolyForm Noncommercial bu
+dengeyi kurar ve App Store dağıtımıyla çelişmez (GPL/AGPL'in aksine).
+
+**Varlıklar hakkında:** Kat planları, mağaza adları ve marka logoları
+**ilgili sahiplerine aittir**; bu depoda yalnızca eğitim amaçlı, çevrimdışı bir
+demo uygulamasında kullanılmaktadır. Ticari kullanım için Metropol İstanbul AVM
+ve marka sahiplerinden izin gerekir. Ayrıntı: [ASSETS.md](ASSETS.md).
 
 ---
 
 <sub>Mehmet Efe Aytaş · 241041103 · İstanbul Gedik Üniversitesi — Bilgisayar Mühendisliği
-· Bitirme Projesi, Aralık 2026</sub>
+· YAZ305 Mobil Yazılım Geliştirme dersi projesi, Aralık 2026</sub>

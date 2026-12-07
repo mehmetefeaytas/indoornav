@@ -1,0 +1,1099 @@
+{
+  "generatedAt": "2026-12-05T12:06:05.784Z",
+  "generator": "tools/data_pipeline/download_logos.mjs",
+  "source": "places.json logoUrl (Mallframe resmi)",
+  "counts": {
+    "total": 217,
+    "withLogoUrl": 217,
+    "downloaded": 217,
+    "reused": 0,
+    "failed": 0
+  },
+  "entries": {
+    "place_1Hppy5aA9e": {
+      "path": "assets/logos/place_1Hppy5aA9e.jpg",
+      "name": "Accessorize",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/457_original.jpg?1360772131"
+    },
+    "place_JANKA86O0L": {
+      "path": "assets/logos/place_JANKA86O0L.jpg",
+      "name": "Arby's",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/469_original.jpg?1360772190"
+    },
+    "place_UbGGerZyi9": {
+      "path": "assets/logos/place_UbGGerZyi9.jpg",
+      "name": "Arifoğlu",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/471_original.jpg?1360772198"
+    },
+    "place_XaFF6CVbht": {
+      "path": "assets/logos/place_XaFF6CVbht.jpg",
+      "name": "Ariş Pırlanta",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/472_original.jpg?1360772204"
+    },
+    "place_mtxjther37": {
+      "path": "assets/logos/place_mtxjther37.jpg",
+      "name": "Asyıldız Döviz",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4865_original.jpg?1550670569"
+    },
+    "place_g9IHc31PuN": {
+      "path": "assets/logos/place_g9IHc31PuN.jpg",
+      "name": "Atasay",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/476_original.jpg?1528121490"
+    },
+    "place_GQ8-MhIlAM": {
+      "path": "assets/logos/place_GQ8-MhIlAM.png",
+      "name": "1401 Coffee",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/d4463e41-e8e4-4d46-863b-4b667d7db6e8.png?1747403426086"
+    },
+    "place_tSno8tEuj1": {
+      "path": "assets/logos/place_tSno8tEuj1.png",
+      "name": "Altınbaş",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/6ae5bef1-4922-483b-9f80-e5f73e91aedf.png?1678360845126"
+    },
+    "place_DbaamP85sQ": {
+      "path": "assets/logos/place_DbaamP85sQ.png",
+      "name": "Ambar-Goes Cafe",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/c842e4ab-b914-4616-8162-7a89de52b7cc.png?1568015802576"
+    },
+    "place_xxC1OfLSDv": {
+      "path": "assets/logos/place_xxC1OfLSDv.jpg",
+      "name": "BEYMEN",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/108_original.jpg?1360770351"
+    },
+    "place_rElGQa_1D9": {
+      "path": "assets/logos/place_rElGQa_1D9.png",
+      "name": "Adore Oyuncak",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/bc30ad3d-0ef5-49ee-ada7-b8ab7dd83926.png?1576581431347"
+    },
+    "place_Tx0k2kc96T": {
+      "path": "assets/logos/place_Tx0k2kc96T.png",
+      "name": "Adidas",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/cfcdf321-af58-432d-a30c-86a371b773f4.png?1734011712870"
+    },
+    "place_1NHNeZgnqC": {
+      "path": "assets/logos/place_1NHNeZgnqC.png",
+      "name": "Ak Naturel Kuru Temizleme",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/b6c236c6-2a20-413a-8442-abc7abdb9a1f.png?1600958928302"
+    },
+    "place_P0JHxq77-c": {
+      "path": "assets/logos/place_P0JHxq77-c.png",
+      "name": "Altınyıldız Classics",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/d4e859f2-24e1-4be4-87f1-79c7b6c4d979.png?1570779836512"
+    },
+    "place_8Yr852eOoD": {
+      "path": "assets/logos/place_8Yr852eOoD.png",
+      "name": "Avva",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/95638df6-8902-4707-8804-59a4047dd07d.png?1775047947956"
+    },
+    "place_Gned8t_Vs9": {
+      "path": "assets/logos/place_Gned8t_Vs9.png",
+      "name": "Azra Eczanesi",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/c81d256b-b5cf-4f5e-8166-3a5246011aad.png?1754299003445"
+    },
+    "place_ASOsZSvirR": {
+      "path": "assets/logos/place_ASOsZSvirR.png",
+      "name": "Atasun Optik",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/6d708408-68e9-4b04-802a-cc8d19f8f437.png?1607692860568"
+    },
+    "place_AOnVLKz2em": {
+      "path": "assets/logos/place_AOnVLKz2em.jpg",
+      "name": "Benetton",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/6_original.jpg?1360769831"
+    },
+    "place_CJ4AKdC8PY": {
+      "path": "assets/logos/place_CJ4AKdC8PY.png",
+      "name": "BOYNER",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/b1843bf3-3fea-45ec-994f-d073971c8167.png?1571350333262"
+    },
+    "place_TIqIvLk8JY": {
+      "path": "assets/logos/place_TIqIvLk8JY.jpg",
+      "name": "Beymen Club",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/107_original.jpg?1360770346"
+    },
+    "place_EUptrNQoy-": {
+      "path": "assets/logos/place_EUptrNQoy-.jpg",
+      "name": "Bfair",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/583_original.jpg?1528122112"
+    },
+    "place_lx7TIen5ft": {
+      "path": "assets/logos/place_lx7TIen5ft.jpg",
+      "name": "Big Chef's",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/547_original.jpg?1497602308"
+    },
+    "place_PM7rmpUE37": {
+      "path": "assets/logos/place_PM7rmpUE37.jpg",
+      "name": "Black Spade",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/2865_original.jpg?1490687617"
+    },
+    "place_YINjqK7ONM": {
+      "path": "assets/logos/place_YINjqK7ONM.png",
+      "name": "Balloon Corner",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/1b5b7289-177f-4888-8e87-8385e9396838.png?1784013948733"
+    },
+    "place_Ly8Au7Zk1F": {
+      "path": "assets/logos/place_Ly8Au7Zk1F.jpg",
+      "name": "Bodrum Mantı",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3664_original.jpg?1494595478"
+    },
+    "place_nf-BxOfo7L": {
+      "path": "assets/logos/place_nf-BxOfo7L.jpg",
+      "name": "Bosch",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/114_original.jpg?1360770383"
+    },
+    "place_JmHbzQA5Vy": {
+      "path": "assets/logos/place_JmHbzQA5Vy.png",
+      "name": "Bella Maison",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/5d427ec8-12be-447c-883a-5ad7b50f3c3a.png?1753192844576"
+    },
+    "place_9PYyZ9w3Uh": {
+      "path": "assets/logos/place_9PYyZ9w3Uh.png",
+      "name": "Beylerbeyi Muhallebicisi",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/020cbe2d-e97a-4815-a886-81f6f387e04b.png?1581315050869"
+    },
+    "place_aWQiMxZEit": {
+      "path": "assets/logos/place_aWQiMxZEit.jpg",
+      "name": "Burger House",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/1315_original.jpg?1461583857"
+    },
+    "place_dREk0PdcMU": {
+      "path": "assets/logos/place_dREk0PdcMU.jpg",
+      "name": "CARREFOUR",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/1427_original.jpg?1378126494"
+    },
+    "place_Po_EI9Lhpz": {
+      "path": "assets/logos/place_Po_EI9Lhpz.jpg",
+      "name": "Burger King",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/120_original.jpg?1360770415"
+    },
+    "place_d6g64ghoY9": {
+      "path": "assets/logos/place_d6g64ghoY9.png",
+      "name": "Blak Coffee Co.",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/b0c7d1ae-9d10-444a-9c0f-84fd066c826b.png?1794839740044"
+    },
+    "place_8bOezMyQlj": {
+      "path": "assets/logos/place_8bOezMyQlj.png",
+      "name": "Blue Diamond",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/434c9432-7977-4617-9f8c-3e922dc28b4e.png?1783938017570"
+    },
+    "place_T-WFLIP-13": {
+      "path": "assets/logos/place_T-WFLIP-13.png",
+      "name": "Brooks Brothers",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/b2e0c862-7bff-422c-a80a-f8d3f87072e5.png?1715846494644"
+    },
+    "place_aspAUOtWww": {
+      "path": "assets/logos/place_aspAUOtWww.png",
+      "name": "Bubble Waffle",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/2c68e903-47d3-4191-941f-1307e06453d8.png?1754569488284"
+    },
+    "place_6fpEeNQDE3": {
+      "path": "assets/logos/place_6fpEeNQDE3.png",
+      "name": "Bubu Island",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/d8157164-28df-46ca-8978-1d1f15b48399.png?1621491960725"
+    },
+    "place_rKHnsQQiyM": {
+      "path": "assets/logos/place_rKHnsQQiyM.jpg",
+      "name": "Cook Shop",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4434_original.jpg?1522076063"
+    },
+    "place_rvviTMOtIL": {
+      "path": "assets/logos/place_rvviTMOtIL.png",
+      "name": "CINEMATICA",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/70971fcc-60e7-41c6-9aef-f39918514457.png?1567672541067"
+    },
+    "place_vlhp8tLOwe": {
+      "path": "assets/logos/place_vlhp8tLOwe.png",
+      "name": "CRAFT COFFEE",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/0611d933-67c1-4c32-a954-06eb5d3e671e.png?1744833951525"
+    },
+    "place_Qmtkn1MXYS": {
+      "path": "assets/logos/place_Qmtkn1MXYS.png",
+      "name": "Car Wax",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/d681556f-c8ec-489a-99d0-6e036fdeb278.png?1783940609113"
+    },
+    "place_6AJpP9C7zR": {
+      "path": "assets/logos/place_6AJpP9C7zR.png",
+      "name": "Cacharel",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/0e8c42a2-ab71-4a54-9700-7400936c570d.png?1690452037671"
+    },
+    "place_doH1lTPfRJ": {
+      "path": "assets/logos/place_doH1lTPfRJ.png",
+      "name": "Carl’s Jr",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/8496a6a5-6974-4e31-8ed0-734ca409632c.png?1762778015629"
+    },
+    "place_7Tp59vBkxG": {
+      "path": "assets/logos/place_7Tp59vBkxG.jpg",
+      "name": "Creaphone",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4452_original.jpg?1524135620"
+    },
+    "place_9vHwAD3TRu": {
+      "path": "assets/logos/place_9vHwAD3TRu.png",
+      "name": "Chakra",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/2c0bc89d-029b-436b-aecd-09a2a0cd2da6.png?1690196043040"
+    },
+    "place_JeYGivxV99": {
+      "path": "assets/logos/place_JeYGivxV99.jpg",
+      "name": "D&R",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/153_original.jpg?1360770601"
+    },
+    "place_48k2bgMUz8": {
+      "path": "assets/logos/place_48k2bgMUz8.png",
+      "name": "Columbia",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/23ca3f2e-6195-4c1e-9d26-e63de9c96780.png?1608019979902"
+    },
+    "place_JQXSVY0BWG": {
+      "path": "assets/logos/place_JQXSVY0BWG.jpg",
+      "name": "DECATHLON",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/17_original.jpg?1547710930"
+    },
+    "place_rspJemZ6Rm": {
+      "path": "assets/logos/place_rspJemZ6Rm.jpg",
+      "name": "Dagi",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3592_original.jpg?1485423585"
+    },
+    "place_gY8xzg0ILo": {
+      "path": "assets/logos/place_gY8xzg0ILo.jpg",
+      "name": "Desa",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4094_original.jpg?1508934172"
+    },
+    "place_eDBCueTdKu": {
+      "path": "assets/logos/place_eDBCueTdKu.png",
+      "name": "Coral Travel",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/424cb4ae-202a-47c8-a75c-d179501d99dd.png?1589969560745"
+    },
+    "place_hGOLFyY5Gp": {
+      "path": "assets/logos/place_hGOLFyY5Gp.png",
+      "name": "DASDAS",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/2cc6c98f-eead-4fb2-9a31-be24012514ff.png?1568015763498"
+    },
+    "place_FE8HJHSenM": {
+      "path": "assets/logos/place_FE8HJHSenM.png",
+      "name": "Doyuyo",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/5da1472b-caba-4a69-bfde-34e5ba7a0c4a.png?1778487688636"
+    },
+    "place_Nyd6HkUmP6": {
+      "path": "assets/logos/place_Nyd6HkUmP6.jpg",
+      "name": "Ets Tur",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/187_original.jpg?1360770761"
+    },
+    "place_0BiY2Qz3M-": {
+      "path": "assets/logos/place_0BiY2Qz3M-.png",
+      "name": "Dürümle",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/525fd0e7-fe52-492e-b4f2-2af2faa34096.png?1556282181037"
+    },
+    "place_zekzk-TCWG": {
+      "path": "assets/logos/place_zekzk-TCWG.png",
+      "name": "E-BEBEK",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/b8d6bfcd-64c2-4586-b627-64f78628e275.png?1795601859902"
+    },
+    "place_5eHTXHvlNT": {
+      "path": "assets/logos/place_5eHTXHvlNT.png",
+      "name": "ESTEWORLD",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/4ba15c0c-c3b6-4f0b-ac17-5c90db3f6976.png?1568015847752"
+    },
+    "place_iI8vH3_BP8": {
+      "path": "assets/logos/place_iI8vH3_BP8.jpg",
+      "name": "FLORMAR",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3939_original.jpg?1501482627"
+    },
+    "place_y5p28gKvhn": {
+      "path": "assets/logos/place_y5p28gKvhn.png",
+      "name": "EVİDEA",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/24a89893-65f8-4738-a9db-dfc13412d967.png?1568015867971"
+    },
+    "place_uN28inGoBy": {
+      "path": "assets/logos/place_uN28inGoBy.png",
+      "name": "Elle",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/64521ab4-28cc-4adc-948f-16e277e38944.png?1607693182064"
+    },
+    "place_Mh0i1hPr27": {
+      "path": "assets/logos/place_Mh0i1hPr27.png",
+      "name": "Engin Saat",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/6a7f04f5-1dfe-4094-a676-7917927fb0b3.png?1581315076030"
+    },
+    "place_lO_8vZtsYA": {
+      "path": "assets/logos/place_lO_8vZtsYA.jpg",
+      "name": "GS Store",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/1859_original.jpg?1482146132"
+    },
+    "place_tDnMUYxy8Z": {
+      "path": "assets/logos/place_tDnMUYxy8Z.jpg",
+      "name": "Galliard",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3955_original.jpg?1502715518"
+    },
+    "place_YVTeue6bO-": {
+      "path": "assets/logos/place_YVTeue6bO-.jpg",
+      "name": "Gant",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4546_original.jpg?1530516576"
+    },
+    "place_yNm_-hu0p0": {
+      "path": "assets/logos/place_yNm_-hu0p0.jpg",
+      "name": "Gap",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/32_original.jpg?1360769968"
+    },
+    "place_Ybpd7gAnio": {
+      "path": "assets/logos/place_Ybpd7gAnio.jpg",
+      "name": "Giya",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/1300_original.jpg?1378133882"
+    },
+    "place_nxSf8eP0Rw": {
+      "path": "assets/logos/place_nxSf8eP0Rw.jpg",
+      "name": "Golden Rose",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/209_original.jpg?1360770863"
+    },
+    "place_UEcbXJi-TS": {
+      "path": "assets/logos/place_UEcbXJi-TS.jpg",
+      "name": "Gratis",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/211_original.jpg?1360770871"
+    },
+    "place_Eu0chDsidg": {
+      "path": "assets/logos/place_Eu0chDsidg.png",
+      "name": "Fakir",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/fa5b61d2-ab64-4b77-980a-8aa0c915618a.png?1695033493712"
+    },
+    "place_eqW1pHSnIO": {
+      "path": "assets/logos/place_eqW1pHSnIO.png",
+      "name": "Fizyheal",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/4469c4c2-474c-4d8d-befd-34a48ec63dc9.png?1753965394268"
+    },
+    "place_WqGn7R6WiL": {
+      "path": "assets/logos/place_WqGn7R6WiL.jpg",
+      "name": "Göz Grup",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/210_original.jpg?1528207119"
+    },
+    "place_htLvN3dVDv": {
+      "path": "assets/logos/place_htLvN3dVDv.jpg",
+      "name": "Günaydın",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/47_original.jpg?1360770047"
+    },
+    "place_X33wVrM7Bb": {
+      "path": "assets/logos/place_X33wVrM7Bb.png",
+      "name": "Gold İstanbul Kuyumculuk",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/b487cf4f-fd63-443f-8a64-43046e2cd17a.png?1771922498163"
+    },
+    "place_JaumEZg-T_": {
+      "path": "assets/logos/place_JaumEZg-T_.png",
+      "name": "Giovane Gentile",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/058e4bd1-1ce3-48e4-a243-28663b54e931.png?1771578143455"
+    },
+    "place_kJGBHsmYt5": {
+      "path": "assets/logos/place_kJGBHsmYt5.png",
+      "name": "Green Salads",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/72161922-e309-47c5-810e-104a3860fe2c.png?1696842573038"
+    },
+    "place_nTUrF9atN5": {
+      "path": "assets/logos/place_nTUrF9atN5.png",
+      "name": "Gusto",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/486ba5fa-87bf-4580-9add-22eb25136d8b.png?1734431190702"
+    },
+    "place_hL3PDbtUGh": {
+      "path": "assets/logos/place_hL3PDbtUGh.png",
+      "name": "Gözlük Evi",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/9e9dbabb-c0c0-4908-a373-6c130ffdbb43.png?1631621447222"
+    },
+    "place_6Bz8MvEb5o": {
+      "path": "assets/logos/place_6Bz8MvEb5o.png",
+      "name": "HD İskender",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/1530f5ef-cd52-4f03-9e79-cc48f9506a69.png?1706347277549"
+    },
+    "place_XQCNQnO9nC": {
+      "path": "assets/logos/place_XQCNQnO9nC.jpg",
+      "name": "Jimmy Key",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4105_original.jpg?1509969851"
+    },
+    "place_UIZvm4RXKo": {
+      "path": "assets/logos/place_UIZvm4RXKo.png",
+      "name": "HUPALUPA",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/ce7a737a-14fe-44a0-bfeb-2ff9d4d2a8e8.png?1567672460515"
+    },
+    "place_uzDkhziluq": {
+      "path": "assets/logos/place_uzDkhziluq.jpg",
+      "name": "Jolly Tur",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/505_original.jpg?1360772380"
+    },
+    "place_iAnyYpPWq8": {
+      "path": "assets/logos/place_iAnyYpPWq8.png",
+      "name": "HUPALUPA STORE",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/5b98352d-3352-400b-beef-43b312654212.png?1770713091315"
+    },
+    "place_pw88zRp8OS": {
+      "path": "assets/logos/place_pw88zRp8OS.png",
+      "name": "Hello Sweetie",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/d21900a4-f8d1-4f84-b922-e711fcb91751.png?1562162441734"
+    },
+    "place_9b8dGO_9Fe": {
+      "path": "assets/logos/place_9b8dGO_9Fe.jpg",
+      "name": "KOM",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/2286_original.jpg?1485855586"
+    },
+    "place_5K3eyU6_mI": {
+      "path": "assets/logos/place_5K3eyU6_mI.jpg",
+      "name": "KOTON",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/269_original.jpg?1360771176"
+    },
+    "place_fNemz8jIks": {
+      "path": "assets/logos/place_fNemz8jIks.jpg",
+      "name": "Kahve Dünyası",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/248_original.jpg?1360771067"
+    },
+    "place_rlPVODXomn": {
+      "path": "assets/logos/place_rlPVODXomn.jpg",
+      "name": "Karaca",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/250_original.jpg?1360771079"
+    },
+    "place_NSXwhGVoWV": {
+      "path": "assets/logos/place_NSXwhGVoWV.jpg",
+      "name": "Keyfcase",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3435_original.jpg?1475479869"
+    },
+    "place_rclBjykgP5": {
+      "path": "assets/logos/place_rclBjykgP5.png",
+      "name": "Hobbiez World",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/31dc7f86-fc5d-4cfb-a83f-e0c75c1b6ed4.png?1753963275662"
+    },
+    "place_fOb9cG-G89": {
+      "path": "assets/logos/place_fOb9cG-G89.png",
+      "name": "Hmbrgr",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/f6c810f1-43b2-4e17-90ae-be2147234a1d.png?1780321696001"
+    },
+    "place_eyjRHVO3Yb": {
+      "path": "assets/logos/place_eyjRHVO3Yb.png",
+      "name": "KIXX",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/530e71f5-97e5-464f-b792-563dbb083d54.png?1757924930848"
+    },
+    "place_RghFdJH07a": {
+      "path": "assets/logos/place_RghFdJH07a.jpg",
+      "name": "Krispy Kreme",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/270_original.jpg?1360771180"
+    },
+    "place_agAgvghcNY": {
+      "path": "assets/logos/place_agAgvghcNY.png",
+      "name": "Heritage Garage",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/f234caf4-6b01-49a2-9ee1-c66d8b009b4d.png?1795090699664"
+    },
+    "place_xgUlugGbmN": {
+      "path": "assets/logos/place_xgUlugGbmN.png",
+      "name": "Kiğılı",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/c1748006-852e-426c-983a-21e0d2bce4e4.png?1569400811665"
+    },
+    "place_aEjfrplxgS": {
+      "path": "assets/logos/place_aEjfrplxgS.jpg",
+      "name": "Lacoste",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/273_original.jpg?1360771195"
+    },
+    "place_lkitbF_5al": {
+      "path": "assets/logos/place_lkitbF_5al.png",
+      "name": "Knitss",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/8d8b119f-9700-4867-80e5-ddb0c575a034.png?1773037284372"
+    },
+    "place_qUNxnpkzZc": {
+      "path": "assets/logos/place_qUNxnpkzZc.png",
+      "name": "Korkmaz",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/9c13c4c0-d8ed-4adf-b9a1-01bf1b84eeb8.png?1676628290202"
+    },
+    "place_Pw87LOZTDP": {
+      "path": "assets/logos/place_Pw87LOZTDP.png",
+      "name": "LCW",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/ab0b0b55-ebbe-455d-b2be-e5f1dead75d1.png?1734009644249"
+    },
+    "place_mqEYR9qERy": {
+      "path": "assets/logos/place_mqEYR9qERy.png",
+      "name": "KÜPPELİ",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/9d6d7e49-b0ac-474d-b2e0-1cd6705a0f7b.png?1583132522033"
+    },
+    "place_taGmAyxH3M": {
+      "path": "assets/logos/place_taGmAyxH3M.png",
+      "name": "La Luce",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/2fb31ea9-1eff-488b-945f-858f58da6d89.png?1571236949163"
+    },
+    "place_VRN7C8M-4R": {
+      "path": "assets/logos/place_VRN7C8M-4R.png",
+      "name": "Kronotrop",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/8502d6b1-acda-42b0-a593-c3d83055f42c.png?1553673987809"
+    },
+    "place_VfUgOXeQ9x": {
+      "path": "assets/logos/place_VfUgOXeQ9x.png",
+      "name": "Latte Petshop",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/acbf9860-2219-45e5-8310-e1c98154afb4.png?1754297540344"
+    },
+    "place_dAZYLX2BQU": {
+      "path": "assets/logos/place_dAZYLX2BQU.png",
+      "name": "Lcw Home",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/3af37e17-dccd-472b-afb3-ce28e4ca6e87.png?1617272858068"
+    },
+    "place_dS_xz1tcc1": {
+      "path": "assets/logos/place_dS_xz1tcc1.png",
+      "name": "Levi's",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/ef54ca46-5a8a-424d-b6a2-a2a3c7005528.png?1571739973699"
+    },
+    "place_OJ8l2JVaOi": {
+      "path": "assets/logos/place_OJ8l2JVaOi.png",
+      "name": "Lillo Dondurma",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/51a77e99-5abe-41d9-b095-0bad480ce652.png?1776237402439"
+    },
+    "place_Oxrn039Dw5": {
+      "path": "assets/logos/place_Oxrn039Dw5.jpg",
+      "name": "MARKS & SPENCER",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/299_original.jpg?1462964475"
+    },
+    "place_HDUctth18t": {
+      "path": "assets/logos/place_HDUctth18t.jpg",
+      "name": "MEDIA MARKT",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/542_original.jpg?1400145678"
+    },
+    "place_gkdQDv1e67": {
+      "path": "assets/logos/place_gkdQDv1e67.png",
+      "name": "Lizay",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/7eb2cbe5-0f83-478c-a6d0-4235553d18af.png?1632479888189"
+    },
+    "place_tvtSKNCqnX": {
+      "path": "assets/logos/place_tvtSKNCqnX.png",
+      "name": "Lizzbon İstanbul",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/cfe5c8ac-95b4-415d-944c-9c30b5345a9d.png?1769081531378"
+    },
+    "place_0bDnYL9QQQ": {
+      "path": "assets/logos/place_0bDnYL9QQQ.png",
+      "name": "Lu Gelato",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/c57d07a4-4c8b-427d-ac1d-61b767e6f607.png?1776856506895"
+    },
+    "place_2_4EFNJtHC": {
+      "path": "assets/logos/place_2_4EFNJtHC.png",
+      "name": "Lufian",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/0654e3a5-fe4b-4974-9c98-551c15a5d5fa.png?1768992823015"
+    },
+    "place_aqitcWri-v": {
+      "path": "assets/logos/place_aqitcWri-v.jpg",
+      "name": "Mado",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4521_original.jpg?1528206497"
+    },
+    "place_55Lr_9GYoo": {
+      "path": "assets/logos/place_55Lr_9GYoo.png",
+      "name": "MAD Parfumeur Pop-up",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/7783845f-fb79-47fe-b1f6-f8cbbd5f1b64.png?1773209943314"
+    },
+    "place_U8zKEBqaP4": {
+      "path": "assets/logos/place_U8zKEBqaP4.jpg",
+      "name": "Mado Pop-up",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3186_original.jpg?1459338200"
+    },
+    "place_GtdCe0kF9d": {
+      "path": "assets/logos/place_GtdCe0kF9d.png",
+      "name": "MARGRETHE",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/94f8a444-4a3d-44e3-9982-fe0210cc4c59.png?1744834101551"
+    },
+    "place_nlpQfS8kx1H": {
+      "path": "assets/logos/place_nlpQfS8kx1H.jpg",
+      "name": "Mango",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/296_original.jpg?1360771297"
+    },
+    "place_MgJf6vGANg": {
+      "path": "assets/logos/place_MgJf6vGANg.png",
+      "name": "MR.DIY",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/1796c090-58ed-436b-b203-fd7055f1cd4a.png?1769175459265"
+    },
+    "place_uPDY1LbNZI": {
+      "path": "assets/logos/place_uPDY1LbNZI.jpg",
+      "name": "Mavi",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/1940_original.jpg?1405931032"
+    },
+    "place_MzVjTPcb3u": {
+      "path": "assets/logos/place_MzVjTPcb3u.png",
+      "name": "MR.DUMPLING",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/47013d4b-1d3e-460c-bf2f-162cf9c952ab.png?1776237510658"
+    },
+    "place_npURuLNdzh": {
+      "path": "assets/logos/place_npURuLNdzh.png",
+      "name": "Magnolia Shop (Çok yakında açılacak)",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/3808cce7-0e49-4abc-9db3-e03e1a7f9598.png?1795422615655"
+    },
+    "place_vMqWyNvCq8": {
+      "path": "assets/logos/place_vMqWyNvCq8.jpg",
+      "name": "Midpoint",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3039_original.jpg?1462884145"
+    },
+    "place_nrPgIRY2tm": {
+      "path": "assets/logos/place_nrPgIRY2tm.png",
+      "name": "Marie Antoinette",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/92253aa0-8936-4e33-8bb0-7c2c06e333da.png?1562325990760"
+    },
+    "place_0NkyFtHlhO": {
+      "path": "assets/logos/place_0NkyFtHlhO.png",
+      "name": "Marin Gurme",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/34f35eb3-9c56-43d3-bfea-24004e7036f7.png?1776237454787"
+    },
+    "place_tLpTPlFOXF": {
+      "path": "assets/logos/place_tLpTPlFOXF.jpg",
+      "name": "Mizuno",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4781_original.jpg?1544535463"
+    },
+    "place_0AJvK3LkMa": {
+      "path": "assets/logos/place_0AJvK3LkMa.jpg",
+      "name": "Nautica",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/867_original.jpg?1372341432"
+    },
+    "place_e3f1It-wC5": {
+      "path": "assets/logos/place_e3f1It-wC5.png",
+      "name": "Marmara Lostra",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/142aceaa-7390-404d-8216-77bd01c9c32f.png?1553081846438"
+    },
+    "place_vWDftAQ4c8": {
+      "path": "assets/logos/place_vWDftAQ4c8.png",
+      "name": "Marvy Kids",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/c0c62512-3f3b-4b0f-bd75-e8267b6d936b.png?1781092518421"
+    },
+    "place_07ObxHitgx": {
+      "path": "assets/logos/place_07ObxHitgx.jpg",
+      "name": "NetWork",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/317_original.jpg?1360771405"
+    },
+    "place_S4AIkqx9bG": {
+      "path": "assets/logos/place_S4AIkqx9bG.jpg",
+      "name": "Nezih",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/1907_original.jpg?1403878826"
+    },
+    "place_FpiaSKN2Um": {
+      "path": "assets/logos/place_FpiaSKN2Um.png",
+      "name": "Nocturne",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4737_original.png?1541503424"
+    },
+    "place_QMV2KTbe-z": {
+      "path": "assets/logos/place_QMV2KTbe-z.png",
+      "name": "Mi Store",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/03517e46-6175-47fa-a426-466f664aad6c.png?1599227198582"
+    },
+    "place_BrhxvW7den": {
+      "path": "assets/logos/place_BrhxvW7den.png",
+      "name": "Merumy",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/8b0574b4-1001-4e8e-8b47-d1bf87c464ef.png?1771506770819"
+    },
+    "place_oVGWyfGcgH": {
+      "path": "assets/logos/place_oVGWyfGcgH.jpg",
+      "name": "Parisli Cemil Kuaför",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/338_original.jpg?1360771521"
+    },
+    "place_CTvngoISKP": {
+      "path": "assets/logos/place_CTvngoISKP.jpg",
+      "name": "Paşabahçe Mağazaları",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/340_original.jpg?1360771533"
+    },
+    "place_-Q3LVauXUs": {
+      "path": "assets/logos/place_-Q3LVauXUs.jpg",
+      "name": "Penti",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/343_original.jpg?1463042759"
+    },
+    "place_rIaqjuKs6C": {
+      "path": "assets/logos/place_rIaqjuKs6C.png",
+      "name": "PAPARA SUPERMASSIVE GAMER HUB",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/92990cbb-7f2d-4d7a-a170-70f2b81b2e45.png?1776237823589"
+    },
+    "place_u9aLveFlxY": {
+      "path": "assets/logos/place_u9aLveFlxY.png",
+      "name": "Nokta Kırtasiye",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/279fa54d-06a6-429b-a849-7f894242e5b6.png?1568015886921"
+    },
+    "place_PpeitNypyV": {
+      "path": "assets/logos/place_PpeitNypyV.png",
+      "name": "PRIME TOBACCO",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/e696b9b7-d4ea-4710-ad88-2e53d13fd242.png?1776080888618"
+    },
+    "place_Ap9X77ul3O": {
+      "path": "assets/logos/place_Ap9X77ul3O.png",
+      "name": "Nuri Ukan Kuaför",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/60d1e909-1c95-4a57-ab13-37085d110001.png?1776237697900"
+    },
+    "place_jUejYvcS8r": {
+      "path": "assets/logos/place_jUejYvcS8r.png",
+      "name": "PUUFU",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/0a4e85f9-700b-470f-8893-5f5e1db8b78f.png?1755247486645"
+    },
+    "place_4dE1Fo3um3": {
+      "path": "assets/logos/place_4dE1Fo3um3.jpg",
+      "name": "Pidem",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3612_original.jpg?1487918657"
+    },
+    "place_h4o6UpM3vN": {
+      "path": "assets/logos/place_h4o6UpM3vN.png",
+      "name": "Pandora",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/d19016a4-eade-47dd-8af9-a795ef8726f9.png?1567419649745"
+    },
+    "place_iQ2snJ1YVz": {
+      "path": "assets/logos/place_iQ2snJ1YVz.jpg",
+      "name": "Pinkberry",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/349_original.jpg?1360771584"
+    },
+    "place_R_XzzGhEWs": {
+      "path": "assets/logos/place_R_XzzGhEWs.jpg",
+      "name": "Popeyes",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/354_original.jpg?1360771616"
+    },
+    "place_GciARtQa5k": {
+      "path": "assets/logos/place_GciARtQa5k.jpg",
+      "name": "Polo Garage",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/2868_original.jpg?1444656742"
+    },
+    "place_GUWbIBL-dN": {
+      "path": "assets/logos/place_GUWbIBL-dN.png",
+      "name": "Perlos Burger",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/6929ce1a-ffe9-411c-93bf-f438946f5f51.png?1778840198096"
+    },
+    "place_wcpbVC68Oz": {
+      "path": "assets/logos/place_wcpbVC68Oz.jpg",
+      "name": "Rossmann",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/83_original.jpg?1360770219"
+    },
+    "place_hWkktYCmeA": {
+      "path": "assets/logos/place_hWkktYCmeA.jpg",
+      "name": "SUPERSTEP",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3806_original.jpg?1495435206"
+    },
+    "place_Rn1vICewPD": {
+      "path": "assets/logos/place_Rn1vICewPD.png",
+      "name": "Pierre Cardin",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/f47be771-9a04-47d3-8277-b7e69f2cbca7.png?1783938694533"
+    },
+    "place_vZTh1jkufE": {
+      "path": "assets/logos/place_vZTh1jkufE.jpg",
+      "name": "Samsung",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4517_original.jpg?1528205608"
+    },
+    "place_fOzVP8n8cX": {
+      "path": "assets/logos/place_fOzVP8n8cX.png",
+      "name": "Pizza Express",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/8e809aba-9e9e-4b36-aba2-4d8588781130.png?1786708975641"
+    },
+    "place_TjB7vYzzDv": {
+      "path": "assets/logos/place_TjB7vYzzDv.png",
+      "name": "Qualita Milano",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/4b31d69b-19eb-44c1-bd6c-af53fecc8b43.png?1776237890421"
+    },
+    "place_AFD5uceN2o": {
+      "path": "assets/logos/place_AFD5uceN2o.png",
+      "name": "Quick China",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/c7ba0d54-ad20-4170-9826-ea80e1eb4e3a.png?1715266495165"
+    },
+    "place_Nwbq2C2kI8": {
+      "path": "assets/logos/place_Nwbq2C2kI8.jpg",
+      "name": "Sarar",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/374_original.jpg?1360771728"
+    },
+    "place_tnopYYhM2G": {
+      "path": "assets/logos/place_tnopYYhM2G.png",
+      "name": "Reema Fit",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/eaf76545-9de2-4fa8-8fed-9e87f520c8eb.png?1784012949341"
+    },
+    "place_3KOcMQX4g8": {
+      "path": "assets/logos/place_3KOcMQX4g8.jpg",
+      "name": "Shake Shack",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3954_original.jpg?1502716355"
+    },
+    "place_3pGpdxk9uu": {
+      "path": "assets/logos/place_3pGpdxk9uu.jpg",
+      "name": "Siemens",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/381_original.jpg?1360771760"
+    },
+    "place_O280oo1lUW": {
+      "path": "assets/logos/place_O280oo1lUW.jpg",
+      "name": "Silver Stone",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/584_original.jpg?1376313762"
+    },
+    "place_KNr_Qk9JhT": {
+      "path": "assets/logos/place_KNr_Qk9JhT.png",
+      "name": "Saat & Saat",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/486ba9e8-3a45-4427-aa47-e036f9292cd0.png?1568290424792"
+    },
+    "place_Xk85LxrgCX": {
+      "path": "assets/logos/place_Xk85LxrgCX.png",
+      "name": "Salomon",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/a1730705-46f0-4415-9468-91b37dc4c631.png?1572004223416"
+    },
+    "place_JEKJ4yePVk": {
+      "path": "assets/logos/place_JEKJ4yePVk.jpg",
+      "name": "So CHIC",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4583_original.jpg?1533883532"
+    },
+    "place_q_0TprotMt": {
+      "path": "assets/logos/place_q_0TprotMt.png",
+      "name": "Selvage Pop-up",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/72a79a3c-2178-4da6-a420-9c1c40e6669b.png?1776859127546"
+    },
+    "place_MY4fhTQXhe": {
+      "path": "assets/logos/place_MY4fhTQXhe.png",
+      "name": "Seymen Terzi",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/1a27d3a2-1485-4d72-a562-850159b6e9fd.png?1593158717837"
+    },
+    "place_x0gznyRCMi": {
+      "path": "assets/logos/place_x0gznyRCMi.png",
+      "name": "Sintesi",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/bf3202e3-bfbe-4830-aead-579dc5a78eda.png?1771922465771"
+    },
+    "place_SExPLYVyjF": {
+      "path": "assets/logos/place_SExPLYVyjF.jpg",
+      "name": "Starbucks",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3468_original.jpg?1478786594"
+    },
+    "place_FwpPgH3CcR": {
+      "path": "assets/logos/place_FwpPgH3CcR.jpg",
+      "name": "Sunglass Hut",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/89_original.jpg?1360770253"
+    },
+    "place_yWLoFvY__M": {
+      "path": "assets/logos/place_yWLoFvY__M.png",
+      "name": "Skechers",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/adce7590-889c-4c85-a415-8c488cf68e76.png?1570782613096"
+    },
+    "place_V2d6Qf74dH": {
+      "path": "assets/logos/place_V2d6Qf74dH.jpg",
+      "name": "Swarovski",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/401_original.jpg?1378817625"
+    },
+    "place_GaOL855lMs": {
+      "path": "assets/logos/place_GaOL855lMs.png",
+      "name": "Sneaks up",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/486ccd06-3c8f-49c7-bcf3-5e721b2e0308.png?1607693728721"
+    },
+    "place_Th00af0c_E": {
+      "path": "assets/logos/place_Th00af0c_E.png",
+      "name": "SojuBar",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/d0d2254c-1eca-48cf-beb6-a1e299c13fd3.png?1775635849096"
+    },
+    "place_vfHMnrnQXJ": {
+      "path": "assets/logos/place_vfHMnrnQXJ.jpg",
+      "name": "Tefal",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/411_original.jpg?1360771899"
+    },
+    "place_UJ-oANolmh": {
+      "path": "assets/logos/place_UJ-oANolmh.png",
+      "name": "Suwen",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/f18b9cb5-a477-4669-9a45-f70c9e403549.png?1671783495441"
+    },
+    "place_5BW8gc3acS": {
+      "path": "assets/logos/place_5BW8gc3acS.png",
+      "name": "Tapa.co",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/1bcc9427-73a2-4ebb-982c-2fef0f52d18b.png?1795779120675"
+    },
+    "place_7JsS2J7aU7": {
+      "path": "assets/logos/place_7JsS2J7aU7.png",
+      "name": "Tamer Tanca",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/450de798-05ef-4988-ba02-698f1ce997ac.png?1655798837033"
+    },
+    "place_uJsVk8yYV7": {
+      "path": "assets/logos/place_uJsVk8yYV7.jpeg",
+      "name": "The Hunger",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4048_original.jpeg?1508234116"
+    },
+    "place_sMZepeDieb": {
+      "path": "assets/logos/place_sMZepeDieb.png",
+      "name": "Tatil Budur",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/fb39cd81-bf32-4e6a-8705-ededc9be6a65.png?1626433808377"
+    },
+    "place_dc5SaHJgOG": {
+      "path": "assets/logos/place_dc5SaHJgOG.png",
+      "name": "Tavuk Dünyası",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/30db55cc-dbb2-4aae-9a1e-03ef53d0de02.png?1756278539024"
+    },
+    "place_KjpJsFXOII": {
+      "path": "assets/logos/place_KjpJsFXOII.png",
+      "name": "Tchibo",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/f4a31988-0ccf-4330-9ad0-ff45d5c1abfa.png?1645623682245"
+    },
+    "place_T1eI0kD-Jl": {
+      "path": "assets/logos/place_T1eI0kD-Jl.png",
+      "name": "Terra Pizza",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/ba4966fc-d891-4269-afdb-e47d19d64595.png?1566917224018"
+    },
+    "place_H0ypQwW_gc": {
+      "path": "assets/logos/place_H0ypQwW_gc.png",
+      "name": "The House Cafe",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/30491713-9468-42f2-a5d2-12426ad6d5cb.png?1558347430173"
+    },
+    "place_aOYvtRAiSh": {
+      "path": "assets/logos/place_aOYvtRAiSh.jpg",
+      "name": "Tüzün",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/424_original.jpg?1360771964"
+    },
+    "place_swwj_5h358": {
+      "path": "assets/logos/place_swwj_5h358.jpg",
+      "name": "US Polo",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/429_original.jpg?1407151587"
+    },
+    "place_IAXyBDeA7w": {
+      "path": "assets/logos/place_IAXyBDeA7w.png",
+      "name": "The Moose Bay",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/7bdd9132-059c-4f7d-b8d6-700ad4f13c9f.png?1657029392788"
+    },
+    "place_D99xrpmzFR": {
+      "path": "assets/logos/place_D99xrpmzFR.jpg",
+      "name": "Vakko Boutique",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3276_original.jpg?1466406093"
+    },
+    "place_RDEgI1_799": {
+      "path": "assets/logos/place_RDEgI1_799.png",
+      "name": "The Purest Solutions",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/4de1959c-3096-4d06-b4d9-cac4ff67d1bc.png?1779447928981"
+    },
+    "place_n4sBqnOVGw": {
+      "path": "assets/logos/place_n4sBqnOVGw.png",
+      "name": "The Irish Pub",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/008325f1-ebd9-4261-bada-e23dd3e501d9.png?1710311105765"
+    },
+    "place_-1-wRUsFh4": {
+      "path": "assets/logos/place_-1-wRUsFh4.jpg",
+      "name": "Vakko Patisserie",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3978_original.jpg?1508244047"
+    },
+    "place_unxVeCFGtd": {
+      "path": "assets/logos/place_unxVeCFGtd.png",
+      "name": "Tuba Arabacıoğlu Eczanesi",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/53a1e1be-1808-4f7a-85f3-7c70585d2466.png?1596804423065"
+    },
+    "place_eVUG-86aWs": {
+      "path": "assets/logos/place_eVUG-86aWs.png",
+      "name": "Toyzz Shop",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/447eb54e-4527-473b-ad94-5f97a415a53e.png?1560769599570"
+    },
+    "place__aLfZvchh0": {
+      "path": "assets/logos/place__aLfZvchh0.jpg",
+      "name": "W Collection",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/437_original.jpg?1360772033"
+    },
+    "place_8_yT1H6WHq": {
+      "path": "assets/logos/place_8_yT1H6WHq.jpg",
+      "name": "Watsons",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/438_original.jpg?1481287873"
+    },
+    "place_2dOv-OtBCF": {
+      "path": "assets/logos/place_2dOv-OtBCF.jpg",
+      "name": "Yargıcı",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/445_original.jpg?1360772071"
+    },
+    "place_iTqrqUmWkV": {
+      "path": "assets/logos/place_iTqrqUmWkV.png",
+      "name": "Turkcell",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/1cd1a7ba-63ca-47c3-962a-c678c1a8b1aa.png?1628000918927"
+    },
+    "place_9chCJbjOhu": {
+      "path": "assets/logos/place_9chCJbjOhu.jpg",
+      "name": "Yves Rocher",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/1902_original.jpg?1401955157"
+    },
+    "place_UXtu6SHg19": {
+      "path": "assets/logos/place_UXtu6SHg19.png",
+      "name": "Vodafone",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/f44e1451-78de-42f8-9d37-5caca0b7c145.png?1607693836266"
+    },
+    "place_l-avWXKn8o": {
+      "path": "assets/logos/place_l-avWXKn8o.jpg",
+      "name": "Zen Pırlanta",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/454_original.jpg?1360772118"
+    },
+    "place_VE_WSjgBbo": {
+      "path": "assets/logos/place_VE_WSjgBbo.png",
+      "name": "WMF",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/a93f38b1-f843-4c3e-95dd-518d9e42525d.png?1568015993042"
+    },
+    "place_9YMLZPQGis": {
+      "path": "assets/logos/place_9YMLZPQGis.jpg",
+      "name": "Çilek Mobilya",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/1151_original.jpg?1372341277"
+    },
+    "place_CAOJgd8MLk": {
+      "path": "assets/logos/place_CAOJgd8MLk.png",
+      "name": "Xenon Smart",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/6a5d1030-780b-4a90-b263-a2907f677e64.png?1772096307196"
+    },
+    "place_DdYZoX8570": {
+      "path": "assets/logos/place_DdYZoX8570.jpg",
+      "name": "Çöps",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4525_original.jpg?1528207925"
+    },
+    "place_WnrclOX_Gx": {
+      "path": "assets/logos/place_WnrclOX_Gx.jpg",
+      "name": "İgs",
+      "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/1309_original.jpg?1388392384"
+    },
+    "place_DmFIE2RMnZ": {
+      "path": "assets/logos/place_DmFIE2RMnZ.png",
+      "name": "Yataş",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/e8675594-a453-43d8-b393-f173ab2f8a2d.png?1717658643784"
+    },
+    "place_Hqp7tca4x6": {
+      "path": "assets/logos/place_Hqp7tca4x6.png",
+      "name": "Ziyafet Kayseri Mutfağı",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/9c2eb079-0abf-4cec-bc97-17d0bbaa468a.png?1580193929103"
+    },
+    "place_-2kOnUUKd4": {
+      "path": "assets/logos/place_-2kOnUUKd4.png",
+      "name": "Çilek Konsept",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/f96a02ff-69ed-451a-932f-412e5d0d884d.png?1739860166628"
+    },
+    "place_5GiW3LBFJo": {
+      "path": "assets/logos/place_5GiW3LBFJo.png",
+      "name": "İpekyol",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/756a3ce7-8750-49db-9f06-e23029d32c40.png?1690203859032"
+    },
+    "place_9yscqUmV7m": {
+      "path": "assets/logos/place_9yscqUmV7m.png",
+      "name": "İkizler Saat",
+      "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/e1c8277f-a9dc-4c3e-84e6-a13a2d6db1f3.png?1772002310017"
+    },
+    "place_K2BSB0XoY0": {
+      "path": "assets/logos/place_K2BSB0XoY0.png",
+      "name": "ATM",
+      "logoUrl": "https://ronesans.fra1.digitaloceanspaces.com/images/service/service_logo/main/752f2dda-0ac0-4ceb-b42c-e8b385082515.png?1736339954202?1736339954202"
+    },
+    "place_wNwmlepOSO": {
+      "path": "assets/logos/place_wNwmlepOSO.png",
+      "name": "Aile WC",
+      "logoUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/service/service_logo/main/cec2cf21-e1f1-4abd-8404-9b2574234e81.png?1754379648089?1754379648089"
+    },
+    "place__SwfsGSTr7": {
+      "path": "assets/logos/place__SwfsGSTr7.png",
+      "name": "Danışma",
+      "logoUrl": "https://ronesans.fra1.digitaloceanspaces.com/images/service/service_logo/main/f63e1c16-4f15-4fa9-b998-f45288dfff45.png?1736340033844?1736340033844"
+    },
+    "place_uQKIlHloCW": {
+      "path": "assets/logos/place_uQKIlHloCW.png",
+      "name": "Bebek Arabası",
+      "logoUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/service/service_logo/main/c7206b3d-7097-4fed-9fca-523178f87c73.png?1754379244672?1754379244672"
+    },
+    "place_nLn7VbhrZB": {
+      "path": "assets/logos/place_nLn7VbhrZB.png",
+      "name": "Bebek Bakım Odası",
+      "logoUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/service/service_logo/main/40517e7f-5908-4bcd-97f4-a484e8993849.png?1754379627634?1754379627634"
+    },
+    "place_AOijNJUHkL": {
+      "path": "assets/logos/place_AOijNJUHkL.png",
+      "name": "Engelli Sandalyesi",
+      "logoUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/service/service_logo/main/01982995-b5f8-4844-bcee-35bc20a305d2.png?1754379557106?1754379557106"
+    },
+    "place_BqUQn6dami": {
+      "path": "assets/logos/place_BqUQn6dami.png",
+      "name": "Elektrikli Araç Şarj İstasyonu",
+      "logoUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/service/service_logo/main/fcecbe05-5ae0-4c2a-9339-b8654305e091.png?1754379700413?1754379700413"
+    },
+    "place_t5hfvBRS_P": {
+      "path": "assets/logos/place_t5hfvBRS_P.png",
+      "name": "EasyPoint",
+      "logoUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/service/service_logo/main/827ded76-9fbb-4fa0-a030-bd8227cff4a2.png?1761202817343?1761202817343"
+    },
+    "place_AwT6nxn7zy": {
+      "path": "assets/logos/place_AwT6nxn7zy.png",
+      "name": "Engelli WC",
+      "logoUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/service/service_logo/main/9c45ec73-d6f1-458c-a56c-c986369d1fb7.png?1754379677624?1754379677624"
+    },
+    "place_atLMbqI-Pa": {
+      "path": "assets/logos/place_atLMbqI-Pa.png",
+      "name": "Mescit",
+      "logoUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/service/service_logo/main/873945e5-1487-48f7-ba0b-892532d0f9a4.png?1754379608160?1754379608160"
+    },
+    "place_ACHqlEnpYc": {
+      "path": "assets/logos/place_ACHqlEnpYc.png",
+      "name": "Otopark Ödeme Noktası",
+      "logoUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/service/service_logo/main/3874b14a-3bc9-4d64-94f7-548640dc93b0.png?1754379582442?1754379582442"
+    },
+    "place_K47gzbVAmh": {
+      "path": "assets/logos/place_K47gzbVAmh.png",
+      "name": "Vale",
+      "logoUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/service/service_logo/main/8bcf87ea-949e-4773-9f98-7f9639223b02.png?1754379751776?1754379751776"
+    }
+  }
+}

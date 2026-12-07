@@ -1,0 +1,121 @@
+{
+  "datasetId": "metropol_istanbul",
+  "generatedAt": "2026-12-03T21:03:07.168Z",
+  "generator": "tools/data_pipeline/build_graph.mjs",
+  "inputs": {
+    "routeFiles": 201,
+    "geometricRoutes": 175
+  },
+  "counts": {
+    "nodes": 527,
+    "edges": 572,
+    "locationNodes": 233,
+    "corridorVertices": 294
+  },
+  "nodesByType": {
+    "JUNCTION": 81,
+    "CORRIDOR": 200,
+    "ESCALATOR": 13,
+    "STORE": 141,
+    "ATM": 6,
+    "ENTERTAINMENT": 9,
+    "CAFE": 11,
+    "RESTAURANT": 47,
+    "MARKET": 1,
+    "SERVICE_POINT": 1,
+    "BABY_CARE": 7,
+    "RESTROOM": 7,
+    "VALET": 3
+  },
+  "nodesByFloorType": {
+    "0:JUNCTION": 28,
+    "0:CORRIDOR": 46,
+    "-3:CORRIDOR": 13,
+    "-3:JUNCTION": 5,
+    "-2:CORRIDOR": 85,
+    "-2:JUNCTION": 20,
+    "-1:CORRIDOR": 56,
+    "-1:JUNCTION": 28,
+    "-3:ESCALATOR": 3,
+    "-2:ESCALATOR": 4,
+    "-1:ESCALATOR": 4,
+    "0:ESCALATOR": 2,
+    "-3:STORE": 11,
+    "-3:ATM": 6,
+    "-2:ENTERTAINMENT": 3,
+    "-2:STORE": 64,
+    "-2:CAFE": 5,
+    "-2:RESTAURANT": 10,
+    "-2:MARKET": 1,
+    "-2:SERVICE_POINT": 1,
+    "-2:BABY_CARE": 3,
+    "-2:RESTROOM": 3,
+    "-1:STORE": 43,
+    "-1:RESTAURANT": 19,
+    "-1:ENTERTAINMENT": 4,
+    "-1:CAFE": 1,
+    "-1:BABY_CARE": 3,
+    "-1:RESTROOM": 3,
+    "-1:VALET": 1,
+    "0:CAFE": 5,
+    "0:STORE": 23,
+    "0:RESTAURANT": 18,
+    "0:ENTERTAINMENT": 2,
+    "0:BABY_CARE": 1,
+    "0:RESTROOM": 1,
+    "0:VALET": 2
+  },
+  "edgesByType": {
+    "CORRIDOR": 330,
+    "ESCALATOR": 9,
+    "DOORWAY": 233
+  },
+  "access": {
+    "sampled": 163,
+    "derived": 70,
+    "none": 0
+  },
+  "connectivity": {
+    "components": 1,
+    "largestComponent": 527,
+    "disconnectedLocationNodes": 0
+  },
+  "polylineGaps": 0,
+  "calibration": {
+    "method": "GLA ↔ SVG mağaza poligon alanları oranı",
+    "glaM2": 80000,
+    "glaSource": "AVM yönetim şirketi (Asset Yatırım ve Yönetim) yayını: \"80.000 m2 kiralanabilir alan, 250 mağaza\"",
+    "exactStorePolygons": 158,
+    "approxStorePolygons": 51,
+    "estimatedTotalStoreUnits2": 2767243,
+    "metersPerUnit": 0.17003,
+    "buildingFootprintEstimateM": {
+      "width": 543,
+      "height": 204
+    },
+    "alternativeAnchors": [
+      {
+        "name": "400 m cadde-pasaj (pazarlama yayını) ↔ SVG uzun eksen (3192 birim)",
+        "metersPerUnit": 0.1253
+      }
+    ],
+    "uncertaintyNote": "Şematik harita ölçeği nedeniyle ±%30 belirsizlik; birincil değer GLA yönteminden, alternatif çapa bilgi amaçlıdır.",
+    "status": "estimate — saha ölçümüyle doğrulanmalı (plan §4)"
+  },
+  "assumptions": {
+    "floorHeightM": 4.5,
+    "walkSpeedMps": 1.3,
+    "verticalTimeSecPerFloor": {
+      "escalator": 15,
+      "elevator": 25,
+      "stairs": 20
+    },
+    "verticalEdgesBidirectional": "Yürüyen merdiven bankaları her iki yönü hizmet verir varsayıldı",
+    "snapUnits": 1
+  },
+  "knownGaps": [
+    "Dikey geçişler yalnızca örneklenmiş tipleri içerir (escalator). Asansör/merdiven konumları kaynakta yok — saha çalışması gerekir.",
+    "Giriş/çıkış kapıları kaynakta etiketlenmemiş.",
+    "Türetilmiş (derived) kapı kenarları gerçek geometriden yakın düğüme bağlanır; saha doğrulaması önerilir."
+  ]
+}

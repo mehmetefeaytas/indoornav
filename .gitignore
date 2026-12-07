@@ -1,0 +1,47 @@
+# Flutter / Dart
+.dart_tool/
+.build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pub-debug.log
+*.iml
+.idea/
+
+# Flutter build çıktıları (iCloud güvenliği: ağır dizinler senkronizasyona girmesin)
+build/
+build.nosync/
+
+# Node
+node_modules/
+node_modules.nosync/
+npm-debug.log*
+
+# Pipeline geçici/ham çıktılar (arşiv istenirse elle kaldırın)
+tools/data_pipeline/routes/*.json
+
+# Sistem
+.DS_Store
+*.icloud
+.nosync/
+
+# Not: .gitignore'da dizinler için hem `build/` hem düz isim kuralı;
+# symlink'lerin yutulmaması için gerektiğinde ikisini de belirtin.
+
+# GitHub deposunda APK tutulmaz — Release varlığı olarak yayınlanır.
+# (66 MB ikili dosyayı geçmişe gömmemek için.)
+docs/builds/*.apk
+
+# iOS/Flutter üretilen dosyalar
+ios/Flutter/ephemeral/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Podfile.lock
+ios/Pods/
+
+# Android yerel ayarları
+android/local.properties
+android/.gradle/
+
+# Test/pipeline geçici çıktıları
+*.log

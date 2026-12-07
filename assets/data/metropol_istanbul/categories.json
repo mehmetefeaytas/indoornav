@@ -1,0 +1,298 @@
+[
+  {
+    "categoryId": "O2f9UUIhPV",
+    "name": "Aksesuar",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "WTKypzTxVZ",
+    "name": "Ayakkabı",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "yOQ2WePDqx",
+    "name": "Beyaz Eşya",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "rfBAowrNAf",
+    "name": "Cafe",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "vxgnzFhcvS",
+    "name": "Döviz",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "-RsldLEj8J",
+    "name": "Eczane",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "Ai63c0l_tZ",
+    "name": "Elektronik",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "PNjPeodsO7",
+    "name": "Erkek Giyim",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "L_VF0OvyLz",
+    "name": "Ev Dekorasyon",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "2B9DIZd-OA",
+    "name": "Eğlence, Oyuncak",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "oK4xYgInuX",
+    "name": "Giyim",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "AseGVYFqEv",
+    "name": "Güzellik Merkezi",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "WAuGAZwXln",
+    "name": "Hizmet Sektörü",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "K6iiYNl39w",
+    "name": "Kadın Giyim",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "aNS-e9Tdwn",
+    "name": "Kitap/Kırtasiye",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "FSHUCGx2tk",
+    "name": "Kişisel Bakım/Kuaför",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "szGTbf1ARX",
+    "name": "Kozmetik",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "nAOfG3I0rv",
+    "name": "Kuyumcu/Mücevher",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "7JNDTr4dd-",
+    "name": "Market",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "3pwhJtrli5",
+    "name": "Masaj",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "Vy49axicyi",
+    "name": "Operatör",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "TI1142gp0d",
+    "name": "Optik Ürünleri",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "z6kscyWRNE",
+    "name": "Organik ve Doğal Ürünler",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "SkdddSC3nS",
+    "name": "Oyuncak",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "2atrOEfBzO",
+    "name": "Parti Malzemeleri",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "Ree3kK4CHE",
+    "name": "Pet Shop",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "A1TMb6iv1I",
+    "name": "Sanat/Eğlence",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "qIyBFJ5c9B",
+    "name": "Spor Giyim/Ayakkabı",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "VxVdNGj9V3",
+    "name": "Spor Salonu",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "F65uoaGDFb",
+    "name": "Takı/Aksesuar",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "giAN0pD_7l",
+    "name": "Tekel",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "9hoM30YxJy",
+    "name": "Turizm",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "r5rJh7ub1N",
+    "name": "Yapı Market/Ev Gereçleri",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "On4KwJuVQu",
+    "name": "Yeme/İçme",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "ImvrDXiCAF",
+    "name": "Züccaciye",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "Z4pvli6Okz",
+    "name": "Çocuk Giyim",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "categoryId": "W06xflOhDR",
+    "name": "İç Giyim/Giyim",
+    "isSubcategory": false,
+    "parentCategoryId": null,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  }
+]

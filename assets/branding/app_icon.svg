@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  INDOORNAV — uygulama ikonu (kaynak vektör).
+
+  Tasarım: konum pini + navigasyon oku birleşimi; arka planda düşük opaklıkla
+  AVM kat planı çizgileri. 1024×1024, tam kanama (iOS kendi maskesini uygular).
+
+  Rasterleştirme: `flutter test test/branding/render_icon_test.dart`
+  (tüm iOS AppIcon ve Android mipmap boyutlarını üretir).
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#062A6B"/>
+      <stop offset="55%" stop-color="#0B5FFF"/>
+      <stop offset="100%" stop-color="#003FB4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.62">
+      <stop offset="0%" stop-color="#3D86FF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0B5FFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pin" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#4D9BFF"/>
+      <stop offset="45%" stop-color="#0B5FFF"/>
+      <stop offset="100%" stop-color="#00318F"/>
+    </linearGradient>
+    <linearGradient id="route" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <filter id="pinShadow" x="-30%" y="-20%" width="160%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#001845" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- arka plan -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+
+  <!-- kat planı izi (çok hafif) -->
+  <g stroke="#FFFFFF" stroke-opacity="0.13" stroke-width="9" fill="none" stroke-linejoin="round">
+    <path d="M96 706 H352 V604 H520 V700 H700 V612 H928"/>
+    <path d="M96 800 H300 V740 H470 V812 H660 V742 H928"/>
+    <path d="M300 604 V470 H460"/>
+    <path d="M700 612 V470 H860"/>
+    <rect x="386" y="392" width="252" height="104" rx="14"/>
+    <circle cx="250" cy="330" r="38"/>
+    <circle cx="790" cy="300" r="30"/>
+    <path d="M150 250 L232 250 L232 300"/>
+  </g>
+
+  <!-- konum pini -->
+  <g filter="url(#pinShadow)">
+    <path fill="url(#pin)"
+          d="M512 168
+             c-138.1 0 -250 111.9 -250 250
+             0 88.4 46.6 172.4 96.8 241.2
+             40.6 55.6 84.4 100.3 119.7 131.6
+             17.6 15.6 33.5 27.5 46.6 36.5
+             8.6 5.9 14.7 9.6 18.1 11.6
+             3.4 2 9.5 2 18.1 2
+             8.6 0 14.7 0 18.1 -2
+             3.4 -2 9.5 -5.7 18.1 -11.6
+             13.1 -9 29 -20.9 46.6 -36.5
+             35.3 -31.3 79.1 -76 119.7 -131.6
+             50.2 -68.8 96.8 -152.8 96.8 -241.2
+             0 -138.1 -111.9 -250 -250 -250 Z"/>
+  </g>
+
+  <!-- pin iç yuvarlak -->
+  <circle cx="512" cy="418" r="128" fill="#FFFFFF" fill-opacity="0.96"/>
+  <circle cx="512" cy="418" r="74" fill="#0B5FFF"/>
+
+  <!-- rota çizgisi + ok -->
+  <g fill="none" stroke="url(#route)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M236 812
+             C 352 812, 372 700, 470 660
+             S 596 560, 640 452"/>
+  </g>
+  <path fill="#FFFFFF"
+        d="M700 366
+           L 566 470
+           L 636 492
+           L 668 560 Z"/>
+</svg>

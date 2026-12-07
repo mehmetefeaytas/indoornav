@@ -1,0 +1,39 @@
+{
+  "datasetId": "metropol_istanbul",
+  "generatedAt": "2026-12-03T20:49:46.429Z",
+  "generator": "tools/data_pipeline/extract_dataset.mjs",
+  "sourcePage": "https://map-gateway.mallframe.com/tr/malls/s4SAJYqxl/v2/map",
+  "sourceMallUpdatedAt": "2026-03-31T11:48:53.066Z",
+  "source": "mallframe:gateway:s4SAJYqxl",
+  "crossCheckedWith": [
+    "https://www.metropolistanbul.com/magazalar",
+    "https://www.metropolistanbul.com/hizmetler"
+  ],
+  "counts": {
+    "floors": 4,
+    "categories": 37,
+    "places": 217,
+    "stores": 205,
+    "services": 12,
+    "rawLocationEntries": 235,
+    "locations": 233,
+    "sharedLocations": 1,
+    "locationsWithGeometry": 233,
+    "locationsWithoutGeometry": 0,
+    "nodeBindings": 165
+  },
+  "coordinateSystem": {
+    "origin": "top-left of floor plan (SVG uyumlu, y aşağı)",
+    "normalization": "x/3500, y/1500 → 0..1",
+    "svgUnits": {
+      "width": 3500,
+      "height": 1500
+    },
+    "metersPerUnit": null
+  },
+  "verificationSummary": {
+    "rule": "Kaynağı doğrulanamayan veri veri setine girmez (bkz. docs/data_sources.md)",
+    "partialItems": []
+  },
+  "license": "Veri City Partners / Mallframe mülkiyetinde; akademik amaçlı işlenmiştir (docs/data_sources.md §6)"
+}

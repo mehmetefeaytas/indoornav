@@ -1,0 +1,6697 @@
+[
+  {
+    "placeId": "place_GQ8-MhIlAM",
+    "externalId": "GQ8-MhIlAM",
+    "slug": "1401-coffee",
+    "name": "1401 Coffee",
+    "placeType": "CAFE",
+    "categoryIds": [
+      "rfBAowrNAf"
+    ],
+    "categoryNames": [
+      "Cafe"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/d4463e41-e8e4-4d46-863b-4b667d7db6e8.png?1747403426086",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_49A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "HTsHwWudG3WJg"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_1Hppy5aA9e",
+    "externalId": "1Hppy5aA9e",
+    "slug": "accessorize",
+    "name": "Accessorize",
+    "placeType": "STORE",
+    "categoryIds": [
+      "F65uoaGDFb"
+    ],
+    "categoryNames": [
+      "Takı/Aksesuar"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/457_original.jpg?1360772131",
+    "facadeUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/store/store_facade_image/small/e63ca019-228e-4e4a-9656-9cb7fbd5c3b6.jpeg?1774954883777?1774954883777",
+    "web": "http://www.accessorize.com",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_61"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "RVSu0TNXL-bX"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_Tx0k2kc96T",
+    "externalId": "Tx0k2kc96T",
+    "slug": "adidas",
+    "name": "Adidas",
+    "placeType": "STORE",
+    "categoryIds": [
+      "qIyBFJ5c9B"
+    ],
+    "categoryNames": [
+      "Spor Giyim/Ayakkabı"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/cfcdf321-af58-432d-a30c-86a371b773f4.png?1734011712870",
+    "facadeUrl": null,
+    "web": "http://www.adidas.com.tr",
+    "phone": "+90 212 000 00 00",
+    "email": "adidas@metropolistanbul.com",
+    "locationIds": [
+      "KE1_store_35"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "dpek6r7MPAVgs"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_rElGQa_1D9",
+    "externalId": "rElGQa_1D9",
+    "slug": "adore-oyuncak",
+    "name": "Adore Oyuncak",
+    "placeType": "ENTERTAINMENT",
+    "categoryIds": [
+      "SkdddSC3nS"
+    ],
+    "categoryNames": [
+      "Oyuncak"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/bc30ad3d-0ef5-49ee-ada7-b8ab7dd83926.png?1576581431347",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_56"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "COE6rhLRxJey"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_1NHNeZgnqC",
+    "externalId": "1NHNeZgnqC",
+    "slug": "ak-naturel-kuru-temizleme",
+    "name": "Ak Naturel Kuru Temizleme",
+    "placeType": "STORE",
+    "categoryIds": [
+      "WAuGAZwXln"
+    ],
+    "categoryNames": [
+      "Hizmet Sektörü"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/b6c236c6-2a20-413a-8442-abc7abdb9a1f.png?1600958928302",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE3_store_02"
+    ],
+    "floorNos": [
+      -3
+    ],
+    "nodeIds": [
+      "4viU6SHsminJ"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_tSno8tEuj1",
+    "externalId": "tSno8tEuj1",
+    "slug": "altinbas",
+    "name": "Altınbaş",
+    "placeType": "STORE",
+    "categoryIds": [
+      "nAOfG3I0rv"
+    ],
+    "categoryNames": [
+      "Kuyumcu/Mücevher"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/6ae5bef1-4922-483b-9f80-e5f73e91aedf.png?1678360845126",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_21"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "8ixun-Og-DLY"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_P0JHxq77-c",
+    "externalId": "P0JHxq77-c",
+    "slug": "altinyildiz-classics",
+    "name": "Altınyıldız Classics",
+    "placeType": "STORE",
+    "categoryIds": [
+      "PNjPeodsO7"
+    ],
+    "categoryNames": [
+      "Erkek Giyim"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/d4e859f2-24e1-4be4-87f1-79c7b6c4d979.png?1570779836512",
+    "facadeUrl": null,
+    "web": "http://www.altinyildizclassics.com",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_70"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "EtJIMCxGCFq4"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_DbaamP85sQ",
+    "externalId": "DbaamP85sQ",
+    "slug": "ambar-goes-cafe",
+    "name": "Ambar-Goes Cafe",
+    "placeType": "CAFE",
+    "categoryIds": [
+      "rfBAowrNAf"
+    ],
+    "categoryNames": [
+      "Cafe"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/c842e4ab-b914-4616-8162-7a89de52b7cc.png?1568015802576",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_07"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "j80Hng8QIFde"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_JANKA86O0L",
+    "externalId": "JANKA86O0L",
+    "slug": "arby-s",
+    "name": "Arby's",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/469_original.jpg?1360772190",
+    "facadeUrl": null,
+    "web": "http://www.arbys.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_39"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "dlOAR783iTq_b"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_UbGGerZyi9",
+    "externalId": "UbGGerZyi9",
+    "slug": "arifoglu",
+    "name": "Arifoğlu",
+    "placeType": "STORE",
+    "categoryIds": [
+      "z6kscyWRNE"
+    ],
+    "categoryNames": [
+      "Organik ve Doğal Ürünler"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/471_original.jpg?1360772198",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_46"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "D_pgw3onyBx4"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_XaFF6CVbht",
+    "externalId": "XaFF6CVbht",
+    "slug": "aris-pirlanta",
+    "name": "Ariş Pırlanta",
+    "placeType": "STORE",
+    "categoryIds": [
+      "nAOfG3I0rv"
+    ],
+    "categoryNames": [
+      "Kuyumcu/Mücevher"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/472_original.jpg?1360772204",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_27B"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "mkde7YY1aD9s"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_mtxjther37",
+    "externalId": "mtxjther37",
+    "slug": "asyildiz-doviz",
+    "name": "Asyıldız Döviz",
+    "placeType": "STORE",
+    "categoryIds": [
+      "vxgnzFhcvS"
+    ],
+    "categoryNames": [
+      "Döviz"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4865_original.jpg?1550670569",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_150"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "GsBufgJ-c9xc"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_g9IHc31PuN",
+    "externalId": "g9IHc31PuN",
+    "slug": "atasay",
+    "name": "Atasay",
+    "placeType": "STORE",
+    "categoryIds": [
+      "nAOfG3I0rv"
+    ],
+    "categoryNames": [
+      "Kuyumcu/Mücevher"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/476_original.jpg?1528121490",
+    "facadeUrl": null,
+    "web": "http://www.atasay.com",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_45A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "SREl4cgY7Cbkj"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_ASOsZSvirR",
+    "externalId": "ASOsZSvirR",
+    "slug": "atasun-optik",
+    "name": "Atasun Optik",
+    "placeType": "STORE",
+    "categoryIds": [
+      "TI1142gp0d"
+    ],
+    "categoryNames": [
+      "Optik Ürünleri"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/6d708408-68e9-4b04-802a-cc8d19f8f437.png?1607692860568",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_65"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "yq1LTPHAHbonK"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_8Yr852eOoD",
+    "externalId": "8Yr852eOoD",
+    "slug": "avva",
+    "name": "Avva",
+    "placeType": "STORE",
+    "categoryIds": [
+      "PNjPeodsO7"
+    ],
+    "categoryNames": [
+      "Erkek Giyim"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/95638df6-8902-4707-8804-59a4047dd07d.png?1775047947956",
+    "facadeUrl": null,
+    "web": "http://www.avvastore.com",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_25"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "AguJAhoPLOtM"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_Gned8t_Vs9",
+    "externalId": "Gned8t_Vs9",
+    "slug": "azra-eczanesi",
+    "name": "Azra Eczanesi",
+    "placeType": "STORE",
+    "categoryIds": [
+      "-RsldLEj8J"
+    ],
+    "categoryNames": [
+      "Eczane"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/c81d256b-b5cf-4f5e-8166-3a5246011aad.png?1754299003445",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_48"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "EmkejRWATbOL"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_xxC1OfLSDv",
+    "externalId": "xxC1OfLSDv",
+    "slug": "beymen",
+    "name": "BEYMEN",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/108_original.jpg?1360770351",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_32A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "RL0Jhk-m-CkvT"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_CJ4AKdC8PY",
+    "externalId": "CJ4AKdC8PY",
+    "slug": "boyner",
+    "name": "BOYNER",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/b1843bf3-3fea-45ec-994f-d073971c8167.png?1571350333262",
+    "facadeUrl": null,
+    "web": "http://www.boyner.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_21",
+      "KE2_store_43"
+    ],
+    "floorNos": [
+      -2,
+      -1
+    ],
+    "nodeIds": [
+      "UVlgdBCuxyGgI",
+      "9GPM4i-1yF27"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_YINjqK7ONM",
+    "externalId": "YINjqK7ONM",
+    "slug": "balloon-corner",
+    "name": "Balloon Corner",
+    "placeType": "STORE",
+    "categoryIds": [
+      "2atrOEfBzO"
+    ],
+    "categoryNames": [
+      "Parti Malzemeleri"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/1b5b7289-177f-4888-8e87-8385e9396838.png?1784013948733",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE3_store_07"
+    ],
+    "floorNos": [
+      -3
+    ],
+    "nodeIds": [
+      "-TjZ8h8gyb"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_JmHbzQA5Vy",
+    "externalId": "JmHbzQA5Vy",
+    "slug": "bella-maison",
+    "name": "Bella Maison",
+    "placeType": "STORE",
+    "categoryIds": [
+      "L_VF0OvyLz"
+    ],
+    "categoryNames": [
+      "Ev Dekorasyon"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/5d427ec8-12be-447c-883a-5ad7b50f3c3a.png?1753192844576",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_59"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "PDxr2AknnGDc"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_AOnVLKz2em",
+    "externalId": "AOnVLKz2em",
+    "slug": "benetton",
+    "name": "Benetton",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/6_original.jpg?1360769831",
+    "facadeUrl": null,
+    "web": "http://tr.benetton.com",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_59"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "lrNLWaewYQsA"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_9PYyZ9w3Uh",
+    "externalId": "9PYyZ9w3Uh",
+    "slug": "beylerbeyi-muhallebicisi",
+    "name": "Beylerbeyi Muhallebicisi",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/020cbe2d-e97a-4815-a886-81f6f387e04b.png?1581315050869",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_47"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "YcZ7VdO9Ui5g"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_TIqIvLk8JY",
+    "externalId": "TIqIvLk8JY",
+    "slug": "beymen-club",
+    "name": "Beymen Club",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/107_original.jpg?1360770346",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_63"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "73F_VUlt2qHS"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_EUptrNQoy-",
+    "externalId": "EUptrNQoy-",
+    "slug": "bfair",
+    "name": "Bfair",
+    "placeType": "STORE",
+    "categoryIds": [
+      "F65uoaGDFb"
+    ],
+    "categoryNames": [
+      "Takı/Aksesuar"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/583_original.jpg?1528122112",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_57"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "xIKG-OxODEoI"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_lx7TIen5ft",
+    "externalId": "lx7TIen5ft",
+    "slug": "big-chef-s",
+    "name": "Big Chef's",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/547_original.jpg?1497602308",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_09A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "qup4FUy_Tti7_"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_PM7rmpUE37",
+    "externalId": "PM7rmpUE37",
+    "slug": "black-spade",
+    "name": "Black Spade",
+    "placeType": "STORE",
+    "categoryIds": [
+      "W06xflOhDR"
+    ],
+    "categoryNames": [
+      "İç Giyim/Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/2865_original.jpg?1490687617",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_46"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "VrlxpaEjp1Xj"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_d6g64ghoY9",
+    "externalId": "d6g64ghoY9",
+    "slug": "blak-coffee-co",
+    "name": "Blak Coffee Co.",
+    "placeType": "CAFE",
+    "categoryIds": [
+      "rfBAowrNAf"
+    ],
+    "categoryNames": [
+      "Cafe"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/b0c7d1ae-9d10-444a-9c0f-84fd066c826b.png?1794839740044",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_122"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "opOazyunly4w"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_8bOezMyQlj",
+    "externalId": "8bOezMyQlj",
+    "slug": "blue-diamond",
+    "name": "Blue Diamond",
+    "placeType": "STORE",
+    "categoryIds": [
+      "nAOfG3I0rv"
+    ],
+    "categoryNames": [
+      "Kuyumcu/Mücevher"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/434c9432-7977-4617-9f8c-3e922dc28b4e.png?1783938017570",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_62"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "vGloRnKZL29q"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_Ly8Au7Zk1F",
+    "externalId": "Ly8Au7Zk1F",
+    "slug": "bodrum-manti",
+    "name": "Bodrum Mantı",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3664_original.jpg?1494595478",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_26"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "St2eTk5a5_sM"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_nf-BxOfo7L",
+    "externalId": "nf-BxOfo7L",
+    "slug": "bosch",
+    "name": "Bosch",
+    "placeType": "STORE",
+    "categoryIds": [
+      "yOQ2WePDqx"
+    ],
+    "categoryNames": [
+      "Beyaz Eşya"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/114_original.jpg?1360770383",
+    "facadeUrl": null,
+    "web": "http://www.kutup.net",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_57"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "FkPEVtsx83iM"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_T-WFLIP-13",
+    "externalId": "T-WFLIP-13",
+    "slug": "brooks-brothers",
+    "name": "Brooks Brothers",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/b2e0c862-7bff-422c-a80a-f8d3f87072e5.png?1715846494644",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_34AA"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "XF-F4IzZLHM__"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_aspAUOtWww",
+    "externalId": "aspAUOtWww",
+    "slug": "bubble-waffle",
+    "name": "Bubble Waffle",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/2c68e903-47d3-4191-941f-1307e06453d8.png?1754569488284",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_68"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "fB1FHHRn4ZlX"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_6fpEeNQDE3",
+    "externalId": "6fpEeNQDE3",
+    "slug": "bubu-island",
+    "name": "Bubu Island",
+    "placeType": "ENTERTAINMENT",
+    "categoryIds": [
+      "2B9DIZd-OA"
+    ],
+    "categoryNames": [
+      "Eğlence, Oyuncak"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/d8157164-28df-46ca-8978-1d1f15b48399.png?1621491960725",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_83"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "Pl0U22sYiOpM"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_aWQiMxZEit",
+    "externalId": "aWQiMxZEit",
+    "slug": "burger-house",
+    "name": "Burger House",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/1315_original.jpg?1461583857",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_14"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "-p4f3u9oBSBm"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_Po_EI9Lhpz",
+    "externalId": "Po_EI9Lhpz",
+    "slug": "burger-king",
+    "name": "Burger King",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/120_original.jpg?1360770415",
+    "facadeUrl": null,
+    "web": "http://www.burgerking.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_39A"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "dlOAR783iTq_b"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_dREk0PdcMU",
+    "externalId": "dREk0PdcMU",
+    "slug": "carrefour",
+    "name": "CARREFOUR",
+    "placeType": "MARKET",
+    "categoryIds": [
+      "7JNDTr4dd-"
+    ],
+    "categoryNames": [
+      "Market"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/1427_original.jpg?1378126494",
+    "facadeUrl": null,
+    "web": "http://www.carrefoursa.com",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_51"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "WPRPz5afNlDk"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_rvviTMOtIL",
+    "externalId": "rvviTMOtIL",
+    "slug": "cinematica",
+    "name": "CINEMATICA",
+    "placeType": "ENTERTAINMENT",
+    "categoryIds": [
+      "A1TMb6iv1I"
+    ],
+    "categoryNames": [
+      "Sanat/Eğlence"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/70971fcc-60e7-41c6-9aef-f39918514457.png?1567672541067",
+    "facadeUrl": null,
+    "web": null,
+    "phone": "0850 255 9900",
+    "email": "info@cinematica.com.tr",
+    "locationIds": [
+      "K0_store_03A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "YOHZ_-mcTqqKt"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_vlhp8tLOwe",
+    "externalId": "vlhp8tLOwe",
+    "slug": "craft-coffee",
+    "name": "CRAFT COFFEE",
+    "placeType": "CAFE",
+    "categoryIds": [
+      "rfBAowrNAf"
+    ],
+    "categoryNames": [
+      "Cafe"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/0611d933-67c1-4c32-a954-06eb5d3e671e.png?1744833951525",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_04"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "ccLA3nGXL8-W"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_6AJpP9C7zR",
+    "externalId": "6AJpP9C7zR",
+    "slug": "cacharel",
+    "name": "Cacharel",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/0e8c42a2-ab71-4a54-9700-7400936c570d.png?1690452037671",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_71"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "Y5-a8Ex21YC3"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_Qmtkn1MXYS",
+    "externalId": "Qmtkn1MXYS",
+    "slug": "car-wax",
+    "name": "Car Wax",
+    "placeType": "STORE",
+    "categoryIds": [
+      "WAuGAZwXln"
+    ],
+    "categoryNames": [
+      "Hizmet Sektörü"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/d681556f-c8ec-489a-99d0-6e036fdeb278.png?1783940609113",
+    "facadeUrl": null,
+    "web": "http://www.carwax.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE3_store_01"
+    ],
+    "floorNos": [
+      -3
+    ],
+    "nodeIds": [
+      "0Gufm4ilqSs"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_doH1lTPfRJ",
+    "externalId": "doH1lTPfRJ",
+    "slug": "carl-s-jr",
+    "name": "Carl’s Jr",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/8496a6a5-6974-4e31-8ed0-734ca409632c.png?1762778015629",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_16"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "S4BjKA0REvIG"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_9vHwAD3TRu",
+    "externalId": "9vHwAD3TRu",
+    "slug": "chakra",
+    "name": "Chakra",
+    "placeType": "STORE",
+    "categoryIds": [
+      "L_VF0OvyLz"
+    ],
+    "categoryNames": [
+      "Ev Dekorasyon"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/2c0bc89d-029b-436b-aecd-09a2a0cd2da6.png?1690196043040",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_48A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "6ZaZfVG55KbwD"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_48k2bgMUz8",
+    "externalId": "48k2bgMUz8",
+    "slug": "columbia",
+    "name": "Columbia",
+    "placeType": "STORE",
+    "categoryIds": [
+      "qIyBFJ5c9B"
+    ],
+    "categoryNames": [
+      "Spor Giyim/Ayakkabı"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/23ca3f2e-6195-4c1e-9d26-e63de9c96780.png?1608019979902",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_30"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "ku7r2aHKBi6gU"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_rKHnsQQiyM",
+    "externalId": "rKHnsQQiyM",
+    "slug": "cook-shop",
+    "name": "Cook Shop",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4434_original.jpg?1522076063",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_27A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "cRv0PT9Q0t657"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_eDBCueTdKu",
+    "externalId": "eDBCueTdKu",
+    "slug": "coral-travel",
+    "name": "Coral Travel",
+    "placeType": "STORE",
+    "categoryIds": [
+      "9hoM30YxJy"
+    ],
+    "categoryNames": [
+      "Turizm"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/424cb4ae-202a-47c8-a75c-d179501d99dd.png?1589969560745",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE3_store_05"
+    ],
+    "floorNos": [
+      -3
+    ],
+    "nodeIds": [
+      "e_IGeOBdqOxS"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_7Tp59vBkxG",
+    "externalId": "7Tp59vBkxG",
+    "slug": "creaphone",
+    "name": "Creaphone",
+    "placeType": "STORE",
+    "categoryIds": [
+      "O2f9UUIhPV"
+    ],
+    "categoryNames": [
+      "Aksesuar"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4452_original.jpg?1524135620",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_149"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "fTEKHFO7p2f-"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_JeYGivxV99",
+    "externalId": "JeYGivxV99",
+    "slug": "d-ve-r",
+    "name": "D&R",
+    "placeType": "STORE",
+    "categoryIds": [
+      "aNS-e9Tdwn"
+    ],
+    "categoryNames": [
+      "Kitap/Kırtasiye"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/153_original.jpg?1360770601",
+    "facadeUrl": null,
+    "web": "http://www.dr.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_16"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "1KBYXjON68-l"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_hGOLFyY5Gp",
+    "externalId": "hGOLFyY5Gp",
+    "slug": "dasdas",
+    "name": "DASDAS",
+    "placeType": "ENTERTAINMENT",
+    "categoryIds": [
+      "A1TMb6iv1I"
+    ],
+    "categoryNames": [
+      "Sanat/Eğlence"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/2cc6c98f-eead-4fb2-9a31-be24012514ff.png?1568015763498",
+    "facadeUrl": null,
+    "web": null,
+    "phone": "0216 970 03 27",
+    "email": null,
+    "locationIds": [
+      "K0_store_05A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "tTZaVUTuR6Xjl"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_JQXSVY0BWG",
+    "externalId": "JQXSVY0BWG",
+    "slug": "decathlon",
+    "name": "DECATHLON",
+    "placeType": "STORE",
+    "categoryIds": [
+      "qIyBFJ5c9B"
+    ],
+    "categoryNames": [
+      "Spor Giyim/Ayakkabı"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/17_original.jpg?1547710930",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_29"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "fIO8wZFNChsdC"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_rspJemZ6Rm",
+    "externalId": "rspJemZ6Rm",
+    "slug": "dagi",
+    "name": "Dagi",
+    "placeType": "STORE",
+    "categoryIds": [
+      "W06xflOhDR"
+    ],
+    "categoryNames": [
+      "İç Giyim/Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3592_original.jpg?1485423585",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_55"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "HMcnjhrEn_Yi"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_gY8xzg0ILo",
+    "externalId": "gY8xzg0ILo",
+    "slug": "desa",
+    "name": "Desa",
+    "placeType": "STORE",
+    "categoryIds": [
+      "qIyBFJ5c9B"
+    ],
+    "categoryNames": [
+      "Spor Giyim/Ayakkabı"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4094_original.jpg?1508934172",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_68"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "3tacwVey0hI1"
+    ],
+    "isEntertainment": false,
+    "isSoon": true,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_FE8HJHSenM",
+    "externalId": "FE8HJHSenM",
+    "slug": "doyuyo",
+    "name": "Doyuyo",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/5da1472b-caba-4a69-bfde-34e5ba7a0c4a.png?1778487688636",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_42"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "dqBn_cvI_sZD_"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_0BiY2Qz3M-",
+    "externalId": "0BiY2Qz3M-",
+    "slug": "durumle",
+    "name": "Dürümle",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/525fd0e7-fe52-492e-b4f2-2af2faa34096.png?1556282181037",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_13"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "S3egKJTswd7y"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_zekzk-TCWG",
+    "externalId": "zekzk-TCWG",
+    "slug": "e-bebek",
+    "name": "E-BEBEK",
+    "placeType": "STORE",
+    "categoryIds": [
+      "Z4pvli6Okz"
+    ],
+    "categoryNames": [
+      "Çocuk Giyim"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/b8d6bfcd-64c2-4586-b627-64f78628e275.png?1795601859902",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_45"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "PDxr2AknnGDc"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_5eHTXHvlNT",
+    "externalId": "5eHTXHvlNT",
+    "slug": "esteworld",
+    "name": "ESTEWORLD",
+    "placeType": "STORE",
+    "categoryIds": [
+      "AseGVYFqEv"
+    ],
+    "categoryNames": [
+      "Güzellik Merkezi"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/4ba15c0c-c3b6-4f0b-ac17-5c90db3f6976.png?1568015847752",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_91"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "orugRNlV172v"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_y5p28gKvhn",
+    "externalId": "y5p28gKvhn",
+    "slug": "evidea",
+    "name": "EVİDEA",
+    "placeType": "STORE",
+    "categoryIds": [
+      "L_VF0OvyLz"
+    ],
+    "categoryNames": [
+      "Ev Dekorasyon"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/24a89893-65f8-4738-a9db-dfc13412d967.png?1568015867971",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_60"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "kvM8wdOYwK3v"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_uN28inGoBy",
+    "externalId": "uN28inGoBy",
+    "slug": "elle",
+    "name": "Elle",
+    "placeType": "STORE",
+    "categoryIds": [
+      "WTKypzTxVZ"
+    ],
+    "categoryNames": [
+      "Ayakkabı"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/64521ab4-28cc-4adc-948f-16e277e38944.png?1607693182064",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_36"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "3tacwVey0hI1"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_Mh0i1hPr27",
+    "externalId": "Mh0i1hPr27",
+    "slug": "engin-saat",
+    "name": "Engin Saat",
+    "placeType": "STORE",
+    "categoryIds": [
+      "F65uoaGDFb"
+    ],
+    "categoryNames": [
+      "Takı/Aksesuar"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/6a7f04f5-1dfe-4094-a676-7917927fb0b3.png?1581315076030",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_47A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "iOiNhg_AKzrrt"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_Nyd6HkUmP6",
+    "externalId": "Nyd6HkUmP6",
+    "slug": "ets-tur",
+    "name": "Ets Tur",
+    "placeType": "STORE",
+    "categoryIds": [
+      "9hoM30YxJy"
+    ],
+    "categoryNames": [
+      "Turizm"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/187_original.jpg?1360770761",
+    "facadeUrl": null,
+    "web": "http://www.etstur.com",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE3_store_06"
+    ],
+    "floorNos": [
+      -3
+    ],
+    "nodeIds": [
+      "1yURcuj4KJYd"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_iI8vH3_BP8",
+    "externalId": "iI8vH3_BP8",
+    "slug": "flormar",
+    "name": "FLORMAR",
+    "placeType": "STORE",
+    "categoryIds": [
+      "szGTbf1ARX"
+    ],
+    "categoryNames": [
+      "Kozmetik"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3939_original.jpg?1501482627",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_11"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "7BS9hPGJ9XRv"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_Eu0chDsidg",
+    "externalId": "Eu0chDsidg",
+    "slug": "fakir",
+    "name": "Fakir",
+    "placeType": "STORE",
+    "categoryIds": [
+      "Ai63c0l_tZ"
+    ],
+    "categoryNames": [
+      "Elektronik"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/fa5b61d2-ab64-4b77-980a-8aa0c915618a.png?1695033493712",
+    "facadeUrl": null,
+    "web": "http://www.fakir.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_52"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "fT9JXP-cBNbw"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_eqW1pHSnIO",
+    "externalId": "eqW1pHSnIO",
+    "slug": "fizyheal",
+    "name": "Fizyheal",
+    "placeType": "STORE",
+    "categoryIds": [
+      "3pwhJtrli5"
+    ],
+    "categoryNames": [
+      "Masaj"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/4469c4c2-474c-4d8d-befd-34a48ec63dc9.png?1753965394268",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_56"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "zyHKxTbc31l2"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_lO_8vZtsYA",
+    "externalId": "lO_8vZtsYA",
+    "slug": "gs-store",
+    "name": "GS Store",
+    "placeType": "STORE",
+    "categoryIds": [
+      "qIyBFJ5c9B"
+    ],
+    "categoryNames": [
+      "Spor Giyim/Ayakkabı"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/1859_original.jpg?1482146132",
+    "facadeUrl": null,
+    "web": "http://www.gsstore.org",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_07"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "8p7DRLTo9T38"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_tDnMUYxy8Z",
+    "externalId": "tDnMUYxy8Z",
+    "slug": "galliard",
+    "name": "Galliard",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3955_original.jpg?1502715518",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_52A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "3cKZkZ3KoZBIa"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_YVTeue6bO-",
+    "externalId": "YVTeue6bO-",
+    "slug": "gant",
+    "name": "Gant",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4546_original.jpg?1530516576",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_38"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "K-3r-UF2irdk"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_yNm_-hu0p0",
+    "externalId": "yNm_-hu0p0",
+    "slug": "gap",
+    "name": "Gap",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/32_original.jpg?1360769968",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_64"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "TDF4ZhnL2_-u"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_JaumEZg-T_",
+    "externalId": "JaumEZg-T_",
+    "slug": "giovane-gentile",
+    "name": "Giovane Gentile",
+    "placeType": "STORE",
+    "categoryIds": [
+      "PNjPeodsO7"
+    ],
+    "categoryNames": [
+      "Erkek Giyim"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/058e4bd1-1ce3-48e4-a243-28663b54e931.png?1771578143455",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_69"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "HCGWrI2nbVfH"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_Ybpd7gAnio",
+    "externalId": "Ybpd7gAnio",
+    "slug": "giya",
+    "name": "Giya",
+    "placeType": "STORE",
+    "categoryIds": [
+      "nAOfG3I0rv"
+    ],
+    "categoryNames": [
+      "Kuyumcu/Mücevher"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/1300_original.jpg?1378133882",
+    "facadeUrl": null,
+    "web": "http://www.giya.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_42A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "jWfDCNh1nnSwz"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_X33wVrM7Bb",
+    "externalId": "X33wVrM7Bb",
+    "slug": "gold-istanbul-kuyumculuk",
+    "name": "Gold İstanbul Kuyumculuk",
+    "placeType": "STORE",
+    "categoryIds": [
+      "nAOfG3I0rv"
+    ],
+    "categoryNames": [
+      "Kuyumcu/Mücevher"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/b487cf4f-fd63-443f-8a64-43046e2cd17a.png?1771922498163",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_50"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "-OlBNc7HBXg8"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_nxSf8eP0Rw",
+    "externalId": "nxSf8eP0Rw",
+    "slug": "golden-rose",
+    "name": "Golden Rose",
+    "placeType": "STORE",
+    "categoryIds": [
+      "szGTbf1ARX"
+    ],
+    "categoryNames": [
+      "Kozmetik"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/209_original.jpg?1360770863",
+    "facadeUrl": null,
+    "web": "http://www.goldenrose.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_51"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "UOJL7xV2WlK1"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_UEcbXJi-TS",
+    "externalId": "UEcbXJi-TS",
+    "slug": "gratis",
+    "name": "Gratis",
+    "placeType": "STORE",
+    "categoryIds": [
+      "szGTbf1ARX"
+    ],
+    "categoryNames": [
+      "Kozmetik"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/211_original.jpg?1360770871",
+    "facadeUrl": null,
+    "web": "http://www.gratis.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_44"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "fB1FHHRn4ZlX"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_kJGBHsmYt5",
+    "externalId": "kJGBHsmYt5",
+    "slug": "green-salads",
+    "name": "Green Salads",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/72161922-e309-47c5-810e-104a3860fe2c.png?1696842573038",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_19"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "BQ8QFjgV3lSX"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_nTUrF9atN5",
+    "externalId": "nTUrF9atN5",
+    "slug": "gusto",
+    "name": "Gusto",
+    "placeType": "STORE",
+    "categoryIds": [
+      "K6iiYNl39w"
+    ],
+    "categoryNames": [
+      "Kadın Giyim"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/486ba5fa-87bf-4580-9add-22eb25136d8b.png?1734431190702",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_46A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "Ie2u6MCIJzo_o"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_WqGn7R6WiL",
+    "externalId": "WqGn7R6WiL",
+    "slug": "goz-grup",
+    "name": "Göz Grup",
+    "placeType": "STORE",
+    "categoryIds": [
+      "TI1142gp0d"
+    ],
+    "categoryNames": [
+      "Optik Ürünleri"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/210_original.jpg?1528207119",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_66"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "K-3r-UF2irdk"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_hL3PDbtUGh",
+    "externalId": "hL3PDbtUGh",
+    "slug": "gozluk-evi",
+    "name": "Gözlük Evi",
+    "placeType": "STORE",
+    "categoryIds": [
+      "TI1142gp0d"
+    ],
+    "categoryNames": [
+      "Optik Ürünleri"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/9e9dbabb-c0c0-4908-a373-6c130ffdbb43.png?1631621447222",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_17A"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "sqeX16LHzVEF"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_htLvN3dVDv",
+    "externalId": "htLvN3dVDv",
+    "slug": "gunaydin",
+    "name": "Günaydın",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/47_original.jpg?1360770047",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_43"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "-VC1r76PjU2v"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_6Bz8MvEb5o",
+    "externalId": "6Bz8MvEb5o",
+    "slug": "hd-iskender",
+    "name": "HD İskender",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/1530f5ef-cd52-4f03-9e79-cc48f9506a69.png?1706347277549",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_41"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "0KIBj30wdzVMh"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_UIZvm4RXKo",
+    "externalId": "UIZvm4RXKo",
+    "slug": "hupalupa",
+    "name": "HUPALUPA",
+    "placeType": "ENTERTAINMENT",
+    "categoryIds": [
+      "2B9DIZd-OA"
+    ],
+    "categoryNames": [
+      "Eğlence, Oyuncak"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/ce7a737a-14fe-44a0-bfeb-2ff9d4d2a8e8.png?1567672460515",
+    "facadeUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/store/store_facade_image/small/96cffdb5-4b78-49fb-aae4-ddd96d21177c.jpeg?1774957651884?1774957651884",
+    "web": null,
+    "phone": "+90 850 255 5588",
+    "email": "info@hupalupa.com.tr",
+    "locationIds": [
+      "KE1_store_01"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "5TPGDpWtcvb-"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_iAnyYpPWq8",
+    "externalId": "iAnyYpPWq8",
+    "slug": "hupalupa-store",
+    "name": "HUPALUPA STORE",
+    "placeType": "ENTERTAINMENT",
+    "categoryIds": [
+      "SkdddSC3nS"
+    ],
+    "categoryNames": [
+      "Oyuncak"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/5b98352d-3352-400b-beef-43b312654212.png?1770713091315",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_69"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "iEgOpVSX4B8r"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_pw88zRp8OS",
+    "externalId": "pw88zRp8OS",
+    "slug": "hello-sweetie",
+    "name": "Hello Sweetie",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/d21900a4-f8d1-4f84-b922-e711fcb91751.png?1562162441734",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_52"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "9Ee9V0zUjsHe"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_agAgvghcNY",
+    "externalId": "agAgvghcNY",
+    "slug": "heritage-garage",
+    "name": "Heritage Garage",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/f234caf4-6b01-49a2-9ee1-c66d8b009b4d.png?1795090699664",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_29"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "0tuwUKwHRFfS"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_fOb9cG-G89",
+    "externalId": "fOb9cG-G89",
+    "slug": "hmbrgr",
+    "name": "Hmbrgr",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/f6c810f1-43b2-4e17-90ae-be2147234a1d.png?1780321696001",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_18"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "UqPjuZZ3-4Kh"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_rclBjykgP5",
+    "externalId": "rclBjykgP5",
+    "slug": "hobbiez-world",
+    "name": "Hobbiez World",
+    "placeType": "ENTERTAINMENT",
+    "categoryIds": [
+      "SkdddSC3nS"
+    ],
+    "categoryNames": [
+      "Oyuncak"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/31dc7f86-fc5d-4cfb-a83f-e0c75c1b6ed4.png?1753963275662",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_66"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "tVUSwtmIi_-y"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_XQCNQnO9nC",
+    "externalId": "XQCNQnO9nC",
+    "slug": "jimmy-key",
+    "name": "Jimmy Key",
+    "placeType": "STORE",
+    "categoryIds": [
+      "K6iiYNl39w"
+    ],
+    "categoryNames": [
+      "Kadın Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4105_original.jpg?1509969851",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_38A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "pM2XZYYhhHdVP"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_uzDkhziluq",
+    "externalId": "uzDkhziluq",
+    "slug": "jolly-tur",
+    "name": "Jolly Tur",
+    "placeType": "STORE",
+    "categoryIds": [
+      "9hoM30YxJy"
+    ],
+    "categoryNames": [
+      "Turizm"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/505_original.jpg?1360772380",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE3_store_10"
+    ],
+    "floorNos": [
+      -3
+    ],
+    "nodeIds": [
+      "ID4TuENIXzw"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_eyjRHVO3Yb",
+    "externalId": "eyjRHVO3Yb",
+    "slug": "kixx",
+    "name": "KIXX",
+    "placeType": "STORE",
+    "categoryIds": [
+      "VxVdNGj9V3"
+    ],
+    "categoryNames": [
+      "Spor Salonu"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/530e71f5-97e5-464f-b792-563dbb083d54.png?1757924930848",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_28"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "iBwYVhNsrp4hB"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_9b8dGO_9Fe",
+    "externalId": "9b8dGO_9Fe",
+    "slug": "kom",
+    "name": "KOM",
+    "placeType": "STORE",
+    "categoryIds": [
+      "W06xflOhDR"
+    ],
+    "categoryNames": [
+      "İç Giyim/Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/2286_original.jpg?1485855586",
+    "facadeUrl": null,
+    "web": "http://shop.kom.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_47"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "LATPiNFakG0Z"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_5K3eyU6_mI",
+    "externalId": "5K3eyU6_mI",
+    "slug": "koton",
+    "name": "KOTON",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/269_original.jpg?1360771176",
+    "facadeUrl": null,
+    "web": "http://www.koton.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_17"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "C0Nm_vK1KzHE"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_fNemz8jIks",
+    "externalId": "fNemz8jIks",
+    "slug": "kahve-dunyasi",
+    "name": "Kahve Dünyası",
+    "placeType": "CAFE",
+    "categoryIds": [
+      "rfBAowrNAf"
+    ],
+    "categoryNames": [
+      "Cafe"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/248_original.jpg?1360771067",
+    "facadeUrl": null,
+    "web": "http://www.kahvedunyasi.com",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_22A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "EnX8i53XR8UPx"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_rlPVODXomn",
+    "externalId": "rlPVODXomn",
+    "slug": "karaca",
+    "name": "Karaca",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/250_original.jpg?1360771079",
+    "facadeUrl": null,
+    "web": "http://www.karaca.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_18A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "UnLq2eti3iUyJ"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_NSXwhGVoWV",
+    "externalId": "NSXwhGVoWV",
+    "slug": "keyfcase",
+    "name": "Keyfcase",
+    "placeType": "STORE",
+    "categoryIds": [
+      "O2f9UUIhPV"
+    ],
+    "categoryNames": [
+      "Aksesuar"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3435_original.jpg?1475479869",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_70"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "RW7Lk6WbkZmB"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_xgUlugGbmN",
+    "externalId": "xgUlugGbmN",
+    "slug": "kigili",
+    "name": "Kiğılı",
+    "placeType": "STORE",
+    "categoryIds": [
+      "PNjPeodsO7"
+    ],
+    "categoryNames": [
+      "Erkek Giyim"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/c1748006-852e-426c-983a-21e0d2bce4e4.png?1569400811665",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_78"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "ft2_cGQOwTpp"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_lkitbF_5al",
+    "externalId": "lkitbF_5al",
+    "slug": "knitss",
+    "name": "Knitss",
+    "placeType": "STORE",
+    "categoryIds": [
+      "K6iiYNl39w"
+    ],
+    "categoryNames": [
+      "Kadın Giyim"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/8d8b119f-9700-4867-80e5-ddb0c575a034.png?1773037284372",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_44A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "bAd9pkJqCv8Py"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_qUNxnpkzZc",
+    "externalId": "qUNxnpkzZc",
+    "slug": "korkmaz",
+    "name": "Korkmaz",
+    "placeType": "STORE",
+    "categoryIds": [
+      "ImvrDXiCAF"
+    ],
+    "categoryNames": [
+      "Züccaciye"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/9c13c4c0-d8ed-4adf-b9a1-01bf1b84eeb8.png?1676628290202",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_54"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "GsBufgJ-c9xc"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_RghFdJH07a",
+    "externalId": "RghFdJH07a",
+    "slug": "krispy-kreme-oqdqtlnzil",
+    "name": "Krispy Kreme",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/270_original.jpg?1360771180",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_23"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "yqZ3ZtWigcEt-"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_VRN7C8M-4R",
+    "externalId": "VRN7C8M-4R",
+    "slug": "kronotrop",
+    "name": "Kronotrop",
+    "placeType": "CAFE",
+    "categoryIds": [
+      "rfBAowrNAf"
+    ],
+    "categoryNames": [
+      "Cafe"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/8502d6b1-acda-42b0-a593-c3d83055f42c.png?1553673987809",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_08A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "SrGYO0-39rLjy"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_mqEYR9qERy",
+    "externalId": "mqEYR9qERy",
+    "slug": "kuppeli",
+    "name": "KÜPPELİ",
+    "placeType": "STORE",
+    "categoryIds": [
+      "F65uoaGDFb"
+    ],
+    "categoryNames": [
+      "Takı/Aksesuar"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/9d6d7e49-b0ac-474d-b2e0-1cd6705a0f7b.png?1583132522033",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_48"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "I6dXadQbP7Da"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_Pw87LOZTDP",
+    "externalId": "Pw87LOZTDP",
+    "slug": "lcw",
+    "name": "LCW",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/ab0b0b55-ebbe-455d-b2be-e5f1dead75d1.png?1734009644249",
+    "facadeUrl": null,
+    "web": "http://www.lcwaikiki.com",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_37"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "tf1LJfucjh7Lo"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_taGmAyxH3M",
+    "externalId": "taGmAyxH3M",
+    "slug": "la-luce",
+    "name": "La Luce",
+    "placeType": "STORE",
+    "categoryIds": [
+      "K6iiYNl39w"
+    ],
+    "categoryNames": [
+      "Kadın Giyim"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/2fb31ea9-1eff-488b-945f-858f58da6d89.png?1571236949163",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_37A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "YX6qTMeHP0oEx"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_aEjfrplxgS",
+    "externalId": "aEjfrplxgS",
+    "slug": "lacoste",
+    "name": "Lacoste",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/273_original.jpg?1360771195",
+    "facadeUrl": null,
+    "web": "http://www.lacoste.com",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_65"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "YA-XK8eAHktM"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_VfUgOXeQ9x",
+    "externalId": "VfUgOXeQ9x",
+    "slug": "latte-petshop",
+    "name": "Latte Petshop",
+    "placeType": "STORE",
+    "categoryIds": [
+      "Ree3kK4CHE"
+    ],
+    "categoryNames": [
+      "Pet Shop"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/acbf9860-2219-45e5-8310-e1c98154afb4.png?1754297540344",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE3_store_03"
+    ],
+    "floorNos": [
+      -3
+    ],
+    "nodeIds": [
+      "sVF9QbTGgSlv"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_dAZYLX2BQU",
+    "externalId": "dAZYLX2BQU",
+    "slug": "lcw-home",
+    "name": "Lcw Home",
+    "placeType": "STORE",
+    "categoryIds": [
+      "L_VF0OvyLz"
+    ],
+    "categoryNames": [
+      "Ev Dekorasyon"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/3af37e17-dccd-472b-afb3-ce28e4ca6e87.png?1617272858068",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_53"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "sYWbZncCYfei"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_dS_xz1tcc1",
+    "externalId": "dS_xz1tcc1",
+    "slug": "levi-s",
+    "name": "Levi's",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/ef54ca46-5a8a-424d-b6a2-a2a3c7005528.png?1571739973699",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_37"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "N5osGo40_BAv"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_OJ8l2JVaOi",
+    "externalId": "OJ8l2JVaOi",
+    "slug": "lillo-dondurma",
+    "name": "Lillo Dondurma",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/51a77e99-5abe-41d9-b095-0bad480ce652.png?1776237402439",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_50A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "cRv0PT9Q0t657"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_gkdQDv1e67",
+    "externalId": "gkdQDv1e67",
+    "slug": "lizay",
+    "name": "Lizay",
+    "placeType": "STORE",
+    "categoryIds": [
+      "nAOfG3I0rv"
+    ],
+    "categoryNames": [
+      "Kuyumcu/Mücevher"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/7eb2cbe5-0f83-478c-a6d0-4235553d18af.png?1632479888189",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_77"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "npwhVfAwx3RH"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_tvtSKNCqnX",
+    "externalId": "tvtSKNCqnX",
+    "slug": "lizzbon-istanbul",
+    "name": "Lizzbon İstanbul",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/cfe5c8ac-95b4-415d-944c-9c30b5345a9d.png?1769081531378",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_32"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "9V1aXs1ggRh8"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_0bDnYL9QQQ",
+    "externalId": "0bDnYL9QQQ",
+    "slug": "lu-gelato",
+    "name": "Lu Gelato",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/c57d07a4-4c8b-427d-ac1d-61b767e6f607.png?1776856506895",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_151"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "rG58YIS3S2xP"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_2_4EFNJtHC",
+    "externalId": "2_4EFNJtHC",
+    "slug": "lufian",
+    "name": "Lufian",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/0654e3a5-fe4b-4974-9c98-551c15a5d5fa.png?1768992823015",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_79"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "APJDBfwE6CkF"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_55Lr_9GYoo",
+    "externalId": "55Lr_9GYoo",
+    "slug": "mad-parfumeur-pop-up",
+    "name": "MAD Parfumeur Pop-up",
+    "placeType": "STORE",
+    "categoryIds": [
+      "szGTbf1ARX"
+    ],
+    "categoryNames": [
+      "Kozmetik"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/7783845f-fb79-47fe-b1f6-f8cbbd5f1b64.png?1773209943314",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_72"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "fB1FHHRn4ZlX"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_GtdCe0kF9d",
+    "externalId": "GtdCe0kF9d",
+    "slug": "margrethe",
+    "name": "MARGRETHE",
+    "placeType": "STORE",
+    "categoryIds": [
+      "F65uoaGDFb"
+    ],
+    "categoryNames": [
+      "Takı/Aksesuar"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/94f8a444-4a3d-44e3-9982-fe0210cc4c59.png?1744834101551",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_147"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "PDxr2AknnGDc"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_Oxrn039Dw5",
+    "externalId": "Oxrn039Dw5",
+    "slug": "marks-ve-spencer",
+    "name": "MARKS & SPENCER",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/299_original.jpg?1462964475",
+    "facadeUrl": null,
+    "web": "http://www.marksandspencer.com",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_22"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "dpek6r7MPAVgs"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_HDUctth18t",
+    "externalId": "HDUctth18t",
+    "slug": "media-markt",
+    "name": "MEDIA MARKT",
+    "placeType": "STORE",
+    "categoryIds": [
+      "Ai63c0l_tZ"
+    ],
+    "categoryNames": [
+      "Elektronik"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/542_original.jpg?1400145678",
+    "facadeUrl": null,
+    "web": "http://www.mediamarkt.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_82"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "rG58YIS3S2xP"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_MgJf6vGANg",
+    "externalId": "MgJf6vGANg",
+    "slug": "mr-diy",
+    "name": "MR.DIY",
+    "placeType": "STORE",
+    "categoryIds": [
+      "r5rJh7ub1N"
+    ],
+    "categoryNames": [
+      "Yapı Market/Ev Gereçleri"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/1796c090-58ed-436b-b203-fd7055f1cd4a.png?1769175459265",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_10"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "bUlJO_-0lBov"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_MzVjTPcb3u",
+    "externalId": "MzVjTPcb3u",
+    "slug": "mr-dumpling",
+    "name": "MR.DUMPLING",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/47013d4b-1d3e-460c-bf2f-162cf9c952ab.png?1776237510658",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_53"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "XF-F4IzZLHM__"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_aqitcWri-v",
+    "externalId": "aqitcWri-v",
+    "slug": "mado",
+    "name": "Mado",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4521_original.jpg?1528206497",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_02A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "uH7cnslC9Y5qM"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_U8zKEBqaP4",
+    "externalId": "U8zKEBqaP4",
+    "slug": "mado-pop-up",
+    "name": "Mado Pop-up",
+    "placeType": "CAFE",
+    "categoryIds": [
+      "rfBAowrNAf"
+    ],
+    "categoryNames": [
+      "Cafe"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3186_original.jpg?1459338200",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_67"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "EGmfDg1gpm07o"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_npURuLNdzh",
+    "externalId": "npURuLNdzh",
+    "slug": "magnolia-shop-cok-yakinda-acilacak",
+    "name": "Magnolia Shop (Çok yakında açılacak)",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/3808cce7-0e49-4abc-9db3-e03e1a7f9598.png?1795422615655",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_160"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "9GPM4i-1yF27"
+    ],
+    "isEntertainment": false,
+    "isSoon": true,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_nlpQfS8kx1H",
+    "externalId": "nlpQfS8kx1H",
+    "slug": "mango",
+    "name": "Mango",
+    "placeType": "STORE",
+    "categoryIds": [
+      "K6iiYNl39w"
+    ],
+    "categoryNames": [
+      "Kadın Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/296_original.jpg?1360771297",
+    "facadeUrl": null,
+    "web": "http://www.mango.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_13A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "P9HIpNSj-1Jlb"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_nrPgIRY2tm",
+    "externalId": "nrPgIRY2tm",
+    "slug": "marie-antoinette",
+    "name": "Marie Antoinette",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/92253aa0-8936-4e33-8bb0-7c2c06e333da.png?1562325990760",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_156"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "ABKNdBCspt5_"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_0NkyFtHlhO",
+    "externalId": "0NkyFtHlhO",
+    "slug": "marin-gurme",
+    "name": "Marin Gurme",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/34f35eb3-9c56-43d3-bfea-24004e7036f7.png?1776237454787",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_20A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "iETJHodkobBdI"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_e3f1It-wC5",
+    "externalId": "e3f1It-wC5",
+    "slug": "marmara-lostra",
+    "name": "Marmara Lostra",
+    "placeType": "STORE",
+    "categoryIds": [
+      "WAuGAZwXln"
+    ],
+    "categoryNames": [
+      "Hizmet Sektörü"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/142aceaa-7390-404d-8216-77bd01c9c32f.png?1553081846438",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE3_store_09"
+    ],
+    "floorNos": [
+      -3
+    ],
+    "nodeIds": [
+      "C3RJnkk_Mpf"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_vWDftAQ4c8",
+    "externalId": "vWDftAQ4c8",
+    "slug": "marvy-kids",
+    "name": "Marvy Kids",
+    "placeType": "STORE",
+    "categoryIds": [
+      "Z4pvli6Okz"
+    ],
+    "categoryNames": [
+      "Çocuk Giyim"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/c0c62512-3f3b-4b0f-bd75-e8267b6d936b.png?1781092518421",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_49"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "A3OOMaTJ_OOU"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_uPDY1LbNZI",
+    "externalId": "uPDY1LbNZI",
+    "slug": "mavi",
+    "name": "Mavi",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/1940_original.jpg?1405931032",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_31"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "GXNJmi4l5i8OK"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_BrhxvW7den",
+    "externalId": "BrhxvW7den",
+    "slug": "merumy",
+    "name": "Merumy",
+    "placeType": "STORE",
+    "categoryIds": [
+      "szGTbf1ARX"
+    ],
+    "categoryNames": [
+      "Kozmetik"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/8b0574b4-1001-4e8e-8b47-d1bf87c464ef.png?1771506770819",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_24"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "kzstDto-LAQp3"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_QMV2KTbe-z",
+    "externalId": "QMV2KTbe-z",
+    "slug": "mi-store",
+    "name": "Mi Store",
+    "placeType": "STORE",
+    "categoryIds": [
+      "Ai63c0l_tZ"
+    ],
+    "categoryNames": [
+      "Elektronik"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/03517e46-6175-47fa-a426-466f664aad6c.png?1599227198582",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_27"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "7jNy4bU0d8IUv"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_vMqWyNvCq8",
+    "externalId": "vMqWyNvCq8",
+    "slug": "midpoint",
+    "name": "Midpoint",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3039_original.jpg?1462884145",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_04A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "KPlOr8ksnmy05"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_tLpTPlFOXF",
+    "externalId": "tLpTPlFOXF",
+    "slug": "mizuno",
+    "name": "Mizuno",
+    "placeType": "STORE",
+    "categoryIds": [
+      "qIyBFJ5c9B"
+    ],
+    "categoryNames": [
+      "Spor Giyim/Ayakkabı"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4781_original.jpg?1544535463",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_35A"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "dpek6r7MPAVgs"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_0AJvK3LkMa",
+    "externalId": "0AJvK3LkMa",
+    "slug": "nautica",
+    "name": "Nautica",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/867_original.jpg?1372341432",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_67"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "N5osGo40_BAv"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_07ObxHitgx",
+    "externalId": "07ObxHitgx",
+    "slug": "network",
+    "name": "NetWork",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/317_original.jpg?1360771405",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_40"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "YA-XK8eAHktM"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_S4AIkqx9bG",
+    "externalId": "S4AIkqx9bG",
+    "slug": "nezih",
+    "name": "Nezih",
+    "placeType": "STORE",
+    "categoryIds": [
+      "aNS-e9Tdwn"
+    ],
+    "categoryNames": [
+      "Kitap/Kırtasiye"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/1907_original.jpg?1403878826",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_04"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "lrNLWaewYQsA"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_FpiaSKN2Um",
+    "externalId": "FpiaSKN2Um",
+    "slug": "nocturne",
+    "name": "Nocturne",
+    "placeType": "STORE",
+    "categoryIds": [
+      "K6iiYNl39w"
+    ],
+    "categoryNames": [
+      "Kadın Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4737_original.png?1541503424",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_43A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "TjOvfZYlbqwVf"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_u9aLveFlxY",
+    "externalId": "u9aLveFlxY",
+    "slug": "nokta-kirtasiye",
+    "name": "Nokta Kırtasiye",
+    "placeType": "STORE",
+    "categoryIds": [
+      "aNS-e9Tdwn"
+    ],
+    "categoryNames": [
+      "Kitap/Kırtasiye"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/279fa54d-06a6-429b-a849-7f894242e5b6.png?1568015886921",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_139"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "q4v6gQxDkbmC"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_Ap9X77ul3O",
+    "externalId": "Ap9X77ul3O",
+    "slug": "nuri-ukan-kuafor",
+    "name": "Nuri Ukan Kuaför",
+    "placeType": "STORE",
+    "categoryIds": [
+      "FSHUCGx2tk"
+    ],
+    "categoryNames": [
+      "Kişisel Bakım/Kuaför"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/60d1e909-1c95-4a57-ab13-37085d110001.png?1776237697900",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_39A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "ruC962L8hCi07"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_rIaqjuKs6C",
+    "externalId": "rIaqjuKs6C",
+    "slug": "papara-supermassive-gamer-hub",
+    "name": "PAPARA SUPERMASSIVE GAMER HUB",
+    "placeType": "ENTERTAINMENT",
+    "categoryIds": [
+      "2B9DIZd-OA"
+    ],
+    "categoryNames": [
+      "Eğlence, Oyuncak"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/92990cbb-7f2d-4d7a-a170-70f2b81b2e45.png?1776237823589",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_84"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "SBhFze7m2mZ2"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_PpeitNypyV",
+    "externalId": "PpeitNypyV",
+    "slug": "prime-tobacco",
+    "name": "PRIME TOBACCO",
+    "placeType": "STORE",
+    "categoryIds": [
+      "giAN0pD_7l"
+    ],
+    "categoryNames": [
+      "Tekel"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/e696b9b7-d4ea-4710-ad88-2e53d13fd242.png?1776080888618",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_28A",
+      "KE2_store_06"
+    ],
+    "floorNos": [
+      -2,
+      0
+    ],
+    "nodeIds": [
+      "9HvMVJUA3BaUA",
+      "OIHhSq0GPWE4"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_jUejYvcS8r",
+    "externalId": "jUejYvcS8r",
+    "slug": "puufu-68rcev_a9d0",
+    "name": "PUUFU",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/0a4e85f9-700b-470f-8893-5f5e1db8b78f.png?1755247486645",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_36A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "n_HZs3I5-J81c"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_h4o6UpM3vN",
+    "externalId": "h4o6UpM3vN",
+    "slug": "pandora",
+    "name": "Pandora",
+    "placeType": "STORE",
+    "categoryIds": [
+      "nAOfG3I0rv"
+    ],
+    "categoryNames": [
+      "Kuyumcu/Mücevher"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/d19016a4-eade-47dd-8af9-a795ef8726f9.png?1567419649745",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_146"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "K-3r-UF2irdk"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_oVGWyfGcgH",
+    "externalId": "oVGWyfGcgH",
+    "slug": "parisli-cemil-kuafor",
+    "name": "Parisli Cemil Kuaför",
+    "placeType": "STORE",
+    "categoryIds": [
+      "FSHUCGx2tk"
+    ],
+    "categoryNames": [
+      "Kişisel Bakım/Kuaför"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/338_original.jpg?1360771521",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_120"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "7wIVjcDgr1zp"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_CTvngoISKP",
+    "externalId": "CTvngoISKP",
+    "slug": "pasabahce-magazalari",
+    "name": "Paşabahçe Mağazaları",
+    "placeType": "STORE",
+    "categoryIds": [
+      "L_VF0OvyLz"
+    ],
+    "categoryNames": [
+      "Ev Dekorasyon"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/340_original.jpg?1360771533",
+    "facadeUrl": null,
+    "web": "http://www.pasabahcemagazalari.com",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_19A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "n_HZs3I5-J81c"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_-Q3LVauXUs",
+    "externalId": "-Q3LVauXUs",
+    "slug": "penti",
+    "name": "Penti",
+    "placeType": "STORE",
+    "categoryIds": [
+      "W06xflOhDR"
+    ],
+    "categoryNames": [
+      "İç Giyim/Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/343_original.jpg?1463042759",
+    "facadeUrl": null,
+    "web": "http://www.penti.com",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_10"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "VrlxpaEjp1Xj"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_GUWbIBL-dN",
+    "externalId": "GUWbIBL-dN",
+    "slug": "perlos-burger",
+    "name": "Perlos Burger",
+    "placeType": "CAFE",
+    "categoryIds": [
+      "rfBAowrNAf",
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Cafe",
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/6929ce1a-ffe9-411c-93bf-f438946f5f51.png?1778840198096",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_05"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "q6wnLSvhySNl"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_4dE1Fo3um3",
+    "externalId": "4dE1Fo3um3",
+    "slug": "pidem",
+    "name": "Pidem",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3612_original.jpg?1487918657",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_15"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "prRoQ_xWRNYc"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_Rn1vICewPD",
+    "externalId": "Rn1vICewPD",
+    "slug": "pierre-cardin",
+    "name": "Pierre Cardin",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/f47be771-9a04-47d3-8277-b7e69f2cbca7.png?1783938694533",
+    "facadeUrl": null,
+    "web": "http://www.pierrecardin.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_73"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "JXE-a0csqEDt"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_iQ2snJ1YVz",
+    "externalId": "iQ2snJ1YVz",
+    "slug": "pinkberry",
+    "name": "Pinkberry",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/349_original.jpg?1360771584",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_20"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "4QWW0hVzOvnyg"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_fOzVP8n8cX",
+    "externalId": "fOzVP8n8cX",
+    "slug": "pizza-express",
+    "name": "Pizza Express",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/8e809aba-9e9e-4b36-aba2-4d8588781130.png?1786708975641",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_55"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "tTZaVUTuR6Xjl"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_GciARtQa5k",
+    "externalId": "GciARtQa5k",
+    "slug": "polo-garage",
+    "name": "Polo Garage",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/2868_original.jpg?1444656742",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_61"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "OVlBv1hayxXQ"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_R_XzzGhEWs",
+    "externalId": "R_XzzGhEWs",
+    "slug": "popeyes",
+    "name": "Popeyes",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/354_original.jpg?1360771616",
+    "facadeUrl": null,
+    "web": "http://www.popeyes.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_39B"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "dlOAR783iTq_b"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_TjB7vYzzDv",
+    "externalId": "TjB7vYzzDv",
+    "slug": "qualita-milano",
+    "name": "Qualita Milano",
+    "placeType": "STORE",
+    "categoryIds": [
+      "K6iiYNl39w"
+    ],
+    "categoryNames": [
+      "Kadın Giyim"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/4b31d69b-19eb-44c1-bd6c-af53fecc8b43.png?1776237890421",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_41A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "7aW0lLaoQj_4c"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_AFD5uceN2o",
+    "externalId": "AFD5uceN2o",
+    "slug": "quick-china",
+    "name": "Quick China",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/c7ba0d54-ad20-4170-9826-ea80e1eb4e3a.png?1715266495165",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_15A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "rFDQD5YmSu0Te"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_tnopYYhM2G",
+    "externalId": "tnopYYhM2G",
+    "slug": "reema-fit",
+    "name": "Reema Fit",
+    "placeType": "STORE",
+    "categoryIds": [
+      "VxVdNGj9V3"
+    ],
+    "categoryNames": [
+      "Spor Salonu"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/eaf76545-9de2-4fa8-8fed-9e87f520c8eb.png?1784012949341",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_80"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "rPKMlRhReUNYX"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_wcpbVC68Oz",
+    "externalId": "wcpbVC68Oz",
+    "slug": "rossmann",
+    "name": "Rossmann",
+    "placeType": "STORE",
+    "categoryIds": [
+      "szGTbf1ARX"
+    ],
+    "categoryNames": [
+      "Kozmetik"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/83_original.jpg?1360770219",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_36"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "yq1LTPHAHbonK"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_hWkktYCmeA",
+    "externalId": "hWkktYCmeA",
+    "slug": "superstep",
+    "name": "SUPERSTEP",
+    "placeType": "STORE",
+    "categoryIds": [
+      "qIyBFJ5c9B"
+    ],
+    "categoryNames": [
+      "Spor Giyim/Ayakkabı"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3806_original.jpg?1495435206",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_26A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "7xdEmUkPoffHl"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_KNr_Qk9JhT",
+    "externalId": "KNr_Qk9JhT",
+    "slug": "saat-ve-saat",
+    "name": "Saat & Saat",
+    "placeType": "STORE",
+    "categoryIds": [
+      "F65uoaGDFb"
+    ],
+    "categoryNames": [
+      "Takı/Aksesuar"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/486ba9e8-3a45-4427-aa47-e036f9292cd0.png?1568290424792",
+    "facadeUrl": null,
+    "web": "http://www.saatvesaat.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_27"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "JXE-a0csqEDt"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_Xk85LxrgCX",
+    "externalId": "Xk85LxrgCX",
+    "slug": "salomon",
+    "name": "Salomon",
+    "placeType": "STORE",
+    "categoryIds": [
+      "qIyBFJ5c9B"
+    ],
+    "categoryNames": [
+      "Spor Giyim/Ayakkabı"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/a1730705-46f0-4415-9468-91b37dc4c631.png?1572004223416",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_26"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "v2tPtXOUHBRW9"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_vZTh1jkufE",
+    "externalId": "vZTh1jkufE",
+    "slug": "samsung",
+    "name": "Samsung",
+    "placeType": "STORE",
+    "categoryIds": [
+      "Ai63c0l_tZ"
+    ],
+    "categoryNames": [
+      "Elektronik"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4517_original.jpg?1528205608",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_81"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "WciaHyTEVIng"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_Nwbq2C2kI8",
+    "externalId": "Nwbq2C2kI8",
+    "slug": "sarar",
+    "name": "Sarar",
+    "placeType": "STORE",
+    "categoryIds": [
+      "PNjPeodsO7"
+    ],
+    "categoryNames": [
+      "Erkek Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/374_original.jpg?1360771728",
+    "facadeUrl": null,
+    "web": "http://www.sarar.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_24"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "MctDHJLRquYt"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_q_0TprotMt",
+    "externalId": "q_0TprotMt",
+    "slug": "selvage-pop-up",
+    "name": "Selvage Pop-up",
+    "placeType": "STORE",
+    "categoryIds": [
+      "O2f9UUIhPV"
+    ],
+    "categoryNames": [
+      "Aksesuar"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/72a79a3c-2178-4da6-a420-9c1c40e6669b.png?1776859127546",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_71"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "RW7Lk6WbkZmB"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_MY4fhTQXhe",
+    "externalId": "MY4fhTQXhe",
+    "slug": "seymen-terzi",
+    "name": "Seymen Terzi",
+    "placeType": "STORE",
+    "categoryIds": [
+      "WAuGAZwXln"
+    ],
+    "categoryNames": [
+      "Hizmet Sektörü"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/1a27d3a2-1485-4d72-a562-850159b6e9fd.png?1593158717837",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE3_store_11"
+    ],
+    "floorNos": [
+      -3
+    ],
+    "nodeIds": [
+      "-TjZ8h8gyb"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_3KOcMQX4g8",
+    "externalId": "3KOcMQX4g8",
+    "slug": "shake-shack",
+    "name": "Shake Shack",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3954_original.jpg?1502716355",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_21A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "SjpBeEQUyWrfg"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_3pGpdxk9uu",
+    "externalId": "3pGpdxk9uu",
+    "slug": "siemens",
+    "name": "Siemens",
+    "placeType": "STORE",
+    "categoryIds": [
+      "yOQ2WePDqx"
+    ],
+    "categoryNames": [
+      "Beyaz Eşya"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/381_original.jpg?1360771760",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_80"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "GBS8Y41uhuML"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_O280oo1lUW",
+    "externalId": "O280oo1lUW",
+    "slug": "silver-stone",
+    "name": "Silver Stone",
+    "placeType": "STORE",
+    "categoryIds": [
+      "nAOfG3I0rv"
+    ],
+    "categoryNames": [
+      "Kuyumcu/Mücevher"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/584_original.jpg?1376313762",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_02"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "RVSu0TNXL-bX"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_x0gznyRCMi",
+    "externalId": "x0gznyRCMi",
+    "slug": "sintesi",
+    "name": "Sintesi",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/bf3202e3-bfbe-4830-aead-579dc5a78eda.png?1771922465771",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_46A"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "Gx54RCcSnnit"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_yWLoFvY__M",
+    "externalId": "yWLoFvY__M",
+    "slug": "skechers",
+    "name": "Skechers",
+    "placeType": "STORE",
+    "categoryIds": [
+      "qIyBFJ5c9B"
+    ],
+    "categoryNames": [
+      "Spor Giyim/Ayakkabı"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/adce7590-889c-4c85-a415-8c488cf68e76.png?1570782613096",
+    "facadeUrl": null,
+    "web": "http://www.skechers.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_39"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "jAhtaBDK8tI1"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_GaOL855lMs",
+    "externalId": "GaOL855lMs",
+    "slug": "sneaks-up",
+    "name": "Sneaks up",
+    "placeType": "STORE",
+    "categoryIds": [
+      "qIyBFJ5c9B"
+    ],
+    "categoryNames": [
+      "Spor Giyim/Ayakkabı"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/486ccd06-3c8f-49c7-bcf3-5e721b2e0308.png?1607693728721",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_32"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "w25gFuK92Cyvc"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_JEKJ4yePVk",
+    "externalId": "JEKJ4yePVk",
+    "slug": "so-chic",
+    "name": "So CHIC",
+    "placeType": "STORE",
+    "categoryIds": [
+      "nAOfG3I0rv"
+    ],
+    "categoryNames": [
+      "Kuyumcu/Mücevher"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4583_original.jpg?1533883532",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_62"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "iEgOpVSX4B8r"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_Th00af0c_E",
+    "externalId": "Th00af0c_E",
+    "slug": "sojubar",
+    "name": "SojuBar",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/d0d2254c-1eca-48cf-beb6-a1e299c13fd3.png?1775635849096",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_23A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "b3CRTlnXc89BL"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_SExPLYVyjF",
+    "externalId": "SExPLYVyjF",
+    "slug": "starbucks",
+    "name": "Starbucks",
+    "placeType": "CAFE",
+    "categoryIds": [
+      "rfBAowrNAf"
+    ],
+    "categoryNames": [
+      "Cafe"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3468_original.jpg?1478786594",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_06A",
+      "KE2_store_35"
+    ],
+    "floorNos": [
+      -2,
+      0
+    ],
+    "nodeIds": [
+      "TqA_mVtaMr08q",
+      "K4FA3QF5Iq3E"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_FwpPgH3CcR",
+    "externalId": "FwpPgH3CcR",
+    "slug": "sunglass-hut",
+    "name": "Sunglass Hut",
+    "placeType": "STORE",
+    "categoryIds": [
+      "Z4pvli6Okz"
+    ],
+    "categoryNames": [
+      "Çocuk Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/89_original.jpg?1360770253",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_35A"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "HCGWrI2nbVfH"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_UJ-oANolmh",
+    "externalId": "UJ-oANolmh",
+    "slug": "suwen",
+    "name": "Suwen",
+    "placeType": "STORE",
+    "categoryIds": [
+      "W06xflOhDR"
+    ],
+    "categoryNames": [
+      "İç Giyim/Giyim"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/f18b9cb5-a477-4669-9a45-f70c9e403549.png?1671783495441",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_50"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "-LtQfLhsQDBK"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_V2d6Qf74dH",
+    "externalId": "V2d6Qf74dH",
+    "slug": "swarovski",
+    "name": "Swarovski",
+    "placeType": "STORE",
+    "categoryIds": [
+      "nAOfG3I0rv"
+    ],
+    "categoryNames": [
+      "Kuyumcu/Mücevher"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/401_original.jpg?1378817625",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_76"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "MctDHJLRquYt"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_7JsS2J7aU7",
+    "externalId": "7JsS2J7aU7",
+    "slug": "tamer-tanca",
+    "name": "Tamer Tanca",
+    "placeType": "STORE",
+    "categoryIds": [
+      "WTKypzTxVZ"
+    ],
+    "categoryNames": [
+      "Ayakkabı"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/450de798-05ef-4988-ba02-698f1ce997ac.png?1655798837033",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_23"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "zdNL5kBQed_I"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_5BW8gc3acS",
+    "externalId": "5BW8gc3acS",
+    "slug": "tapa-co",
+    "name": "Tapa.co",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/1bcc9427-73a2-4ebb-982c-2fef0f52d18b.png?1795779120675",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_124"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "-7GY6QbGois3"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_sMZepeDieb",
+    "externalId": "sMZepeDieb",
+    "slug": "tatil-budur",
+    "name": "Tatil Budur",
+    "placeType": "STORE",
+    "categoryIds": [
+      "9hoM30YxJy"
+    ],
+    "categoryNames": [
+      "Turizm"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/fb39cd81-bf32-4e6a-8705-ededc9be6a65.png?1626433808377",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE3_store_04"
+    ],
+    "floorNos": [
+      -3
+    ],
+    "nodeIds": [
+      "DJlnVfbbsLXk"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_dc5SaHJgOG",
+    "externalId": "dc5SaHJgOG",
+    "slug": "tavuk-dunyasi",
+    "name": "Tavuk Dünyası",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/30db55cc-dbb2-4aae-9a1e-03ef53d0de02.png?1756278539024",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_49"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "PM-qxiw4gMn5"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_KjpJsFXOII",
+    "externalId": "KjpJsFXOII",
+    "slug": "tchibo",
+    "name": "Tchibo",
+    "placeType": "CAFE",
+    "categoryIds": [
+      "rfBAowrNAf"
+    ],
+    "categoryNames": [
+      "Cafe"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/f4a31988-0ccf-4330-9ad0-ff45d5c1abfa.png?1645623682245",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_16A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "cv2nzZCnWv-it"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_vfHMnrnQXJ",
+    "externalId": "vfHMnrnQXJ",
+    "slug": "tefal",
+    "name": "Tefal",
+    "placeType": "STORE",
+    "categoryIds": [
+      "Ai63c0l_tZ"
+    ],
+    "categoryNames": [
+      "Elektronik"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/411_original.jpg?1360771899",
+    "facadeUrl": null,
+    "web": "http://www.tefal.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_44"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "kvM8wdOYwK3v"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_T1eI0kD-Jl",
+    "externalId": "T1eI0kD-Jl",
+    "slug": "terra-pizza",
+    "name": "Terra Pizza",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/ba4966fc-d891-4269-afdb-e47d19d64595.png?1566917224018",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_17"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "MzlBqxaLVKVG"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_H0ypQwW_gc",
+    "externalId": "H0ypQwW_gc",
+    "slug": "the-house-cafe",
+    "name": "The House Cafe",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/30491713-9468-42f2-a5d2-12426ad6d5cb.png?1558347430173",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_07A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "E89PWw1_adeqD"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_uJsVk8yYV7",
+    "externalId": "uJsVk8yYV7",
+    "slug": "the-hunger",
+    "name": "The Hunger",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4048_original.jpeg?1508234116",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_37AA",
+      "K0_store_34A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "5Q6pveENjeSBN"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_n4sBqnOVGw",
+    "externalId": "n4sBqnOVGw",
+    "slug": "the-irish-pub",
+    "name": "The Irish Pub",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/008325f1-ebd9-4261-bada-e23dd3e501d9.png?1710311105765",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_01A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "wh5O1IXr5iOtT"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_IAXyBDeA7w",
+    "externalId": "IAXyBDeA7w",
+    "slug": "the-moose-bay",
+    "name": "The Moose Bay",
+    "placeType": "STORE",
+    "categoryIds": [
+      "qIyBFJ5c9B"
+    ],
+    "categoryNames": [
+      "Spor Giyim/Ayakkabı"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/7bdd9132-059c-4f7d-b8d6-700ad4f13c9f.png?1657029392788",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_41"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "LbbyJZTUsxWu"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_RDEgI1_799",
+    "externalId": "RDEgI1_799",
+    "slug": "the-purest-solutions",
+    "name": "The Purest Solutions",
+    "placeType": "STORE",
+    "categoryIds": [
+      "AseGVYFqEv"
+    ],
+    "categoryNames": [
+      "Güzellik Merkezi"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/4de1959c-3096-4d06-b4d9-cac4ff67d1bc.png?1779447928981",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_155"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "3tacwVey0hI1"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_eVUG-86aWs",
+    "externalId": "eVUG-86aWs",
+    "slug": "toyzz-shop",
+    "name": "Toyzz Shop",
+    "placeType": "ENTERTAINMENT",
+    "categoryIds": [
+      "SkdddSC3nS"
+    ],
+    "categoryNames": [
+      "Oyuncak"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/447eb54e-4527-473b-ad94-5f97a415a53e.png?1560769599570",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_03"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "tVUSwtmIi_-y"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_unxVeCFGtd",
+    "externalId": "unxVeCFGtd",
+    "slug": "tuba-arabacioglu-eczanesi",
+    "name": "Tuba Arabacıoğlu Eczanesi",
+    "placeType": "STORE",
+    "categoryIds": [
+      "-RsldLEj8J"
+    ],
+    "categoryNames": [
+      "Eczane"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/53a1e1be-1808-4f7a-85f3-7c70585d2466.png?1596804423065",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_40A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "dUQdAlzi1jmUO"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_iTqrqUmWkV",
+    "externalId": "iTqrqUmWkV",
+    "slug": "turkcell",
+    "name": "Turkcell",
+    "placeType": "STORE",
+    "categoryIds": [
+      "Vy49axicyi"
+    ],
+    "categoryNames": [
+      "Operatör"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/1cd1a7ba-63ca-47c3-962a-c678c1a8b1aa.png?1628000918927",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_05"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "A3OOMaTJ_OOU"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_aOYvtRAiSh",
+    "externalId": "aOYvtRAiSh",
+    "slug": "tuzun",
+    "name": "Tüzün",
+    "placeType": "STORE",
+    "categoryIds": [
+      "K6iiYNl39w"
+    ],
+    "categoryNames": [
+      "Kadın Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/424_original.jpg?1360771964",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_17A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "UbmGT_03qFmOf"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_swwj_5h358",
+    "externalId": "swwj_5h358",
+    "slug": "us-polo",
+    "name": "US Polo",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/429_original.jpg?1407151587",
+    "facadeUrl": null,
+    "web": "http://www.uspoloassn.com",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_74"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "AguJAhoPLOtM"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_D99xrpmzFR",
+    "externalId": "D99xrpmzFR",
+    "slug": "vakko-boutique",
+    "name": "Vakko Boutique",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3276_original.jpg?1466406093",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_24A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "5a3xB1sqp5u4K"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_-1-wRUsFh4",
+    "externalId": "-1-wRUsFh4",
+    "slug": "vakko-patisserie",
+    "name": "Vakko Patisserie",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/3978_original.jpg?1508244047",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_25A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "JTeItlqGS7kLD"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_UXtu6SHg19",
+    "externalId": "UXtu6SHg19",
+    "slug": "vodafone",
+    "name": "Vodafone",
+    "placeType": "STORE",
+    "categoryIds": [
+      "Vy49axicyi"
+    ],
+    "categoryNames": [
+      "Operatör"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/f44e1451-78de-42f8-9d37-5caca0b7c145.png?1607693836266",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_58"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "REov-ZVV_WU-"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place__aLfZvchh0",
+    "externalId": "_aLfZvchh0",
+    "slug": "w-collection",
+    "name": "W Collection",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/437_original.jpg?1360772033",
+    "facadeUrl": null,
+    "web": "http://www.wcollection.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_30A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "3cKZkZ3KoZBIa"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_VE_WSjgBbo",
+    "externalId": "VE_WSjgBbo",
+    "slug": "wmf",
+    "name": "WMF",
+    "placeType": "STORE",
+    "categoryIds": [
+      "ImvrDXiCAF"
+    ],
+    "categoryNames": [
+      "Züccaciye"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/a93f38b1-f843-4c3e-95dd-518d9e42525d.png?1568015993042",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_58"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "sobi8I-t89e7"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_8_yT1H6WHq",
+    "externalId": "8_yT1H6WHq",
+    "slug": "watsons",
+    "name": "Watsons",
+    "placeType": "STORE",
+    "categoryIds": [
+      "szGTbf1ARX"
+    ],
+    "categoryNames": [
+      "Kozmetik"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/438_original.jpg?1481287873",
+    "facadeUrl": null,
+    "web": "http://www.watsons.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_09"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "LATPiNFakG0Z"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_CAOJgd8MLk",
+    "externalId": "CAOJgd8MLk",
+    "slug": "xenon-smart",
+    "name": "Xenon Smart",
+    "placeType": "STORE",
+    "categoryIds": [
+      "Ai63c0l_tZ"
+    ],
+    "categoryNames": [
+      "Elektronik"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/6a5d1030-780b-4a90-b263-a2907f677e64.png?1772096307196",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_148"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "npwhVfAwx3RH"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_2dOv-OtBCF",
+    "externalId": "2dOv-OtBCF",
+    "slug": "yargici",
+    "name": "Yargıcı",
+    "placeType": "STORE",
+    "categoryIds": [
+      "oK4xYgInuX"
+    ],
+    "categoryNames": [
+      "Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/445_original.jpg?1360772071",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_64"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "Y_RqIYPa9XzC"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_DmFIE2RMnZ",
+    "externalId": "DmFIE2RMnZ",
+    "slug": "yatas",
+    "name": "Yataş",
+    "placeType": "STORE",
+    "categoryIds": [
+      "L_VF0OvyLz"
+    ],
+    "categoryNames": [
+      "Ev Dekorasyon"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/e8675594-a453-43d8-b393-f173ab2f8a2d.png?1717658643784",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_08"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "I6dXadQbP7Da"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_9chCJbjOhu",
+    "externalId": "9chCJbjOhu",
+    "slug": "yves-rocher",
+    "name": "Yves Rocher",
+    "placeType": "STORE",
+    "categoryIds": [
+      "szGTbf1ARX"
+    ],
+    "categoryNames": [
+      "Kozmetik"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/1902_original.jpg?1401955157",
+    "facadeUrl": null,
+    "web": "http://www.yvesrocher.com.tr",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_75"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "MctDHJLRquYt"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_l-avWXKn8o",
+    "externalId": "l-avWXKn8o",
+    "slug": "zen-pirlanta",
+    "name": "Zen Pırlanta",
+    "placeType": "STORE",
+    "categoryIds": [
+      "nAOfG3I0rv"
+    ],
+    "categoryNames": [
+      "Kuyumcu/Mücevher"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/454_original.jpg?1360772118",
+    "facadeUrl": null,
+    "web": "http://www.zenpirlanta.com",
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_72"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "dx2kRpAHWpHn"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_Hqp7tca4x6",
+    "externalId": "Hqp7tca4x6",
+    "slug": "ziyafet-kayseri-mutfagi",
+    "name": "Ziyafet Kayseri Mutfağı",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/9c2eb079-0abf-4cec-bc97-17d0bbaa468a.png?1580193929103",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_12"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "fB1FHHRn4ZlX"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_-2kOnUUKd4",
+    "externalId": "-2kOnUUKd4",
+    "slug": "cilek-konsept",
+    "name": "Çilek Konsept",
+    "placeType": "STORE",
+    "categoryIds": [
+      "nAOfG3I0rv"
+    ],
+    "categoryNames": [
+      "Kuyumcu/Mücevher"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/f96a02ff-69ed-451a-932f-412e5d0d884d.png?1739860166628",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_33"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "4068L_HExOis"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_9YMLZPQGis",
+    "externalId": "9YMLZPQGis",
+    "slug": "cilek-mobilya",
+    "name": "Çilek Mobilya",
+    "placeType": "STORE",
+    "categoryIds": [
+      "L_VF0OvyLz"
+    ],
+    "categoryNames": [
+      "Ev Dekorasyon"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/1151_original.jpg?1372341277",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_06"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "-LtQfLhsQDBK"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_DdYZoX8570",
+    "externalId": "DdYZoX8570",
+    "slug": "cops",
+    "name": "Çöps",
+    "placeType": "RESTAURANT",
+    "categoryIds": [
+      "On4KwJuVQu"
+    ],
+    "categoryNames": [
+      "Yeme/İçme"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/4525_original.jpg?1528207925",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_store_40"
+    ],
+    "floorNos": [
+      -1
+    ],
+    "nodeIds": [
+      "jJhR9zEg1PVpH"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_WnrclOX_Gx",
+    "externalId": "WnrclOX_Gx",
+    "slug": "igs",
+    "name": "İgs",
+    "placeType": "STORE",
+    "categoryIds": [
+      "PNjPeodsO7"
+    ],
+    "categoryNames": [
+      "Erkek Giyim"
+    ],
+    "logoUrl": "https://d3heiv85u05n2u.cloudfront.net/images/brands/1309_original.jpg?1388392384",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_store_22"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [
+      "ft2_cGQOwTpp"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_9yscqUmV7m",
+    "externalId": "9yscqUmV7m",
+    "slug": "ikizler-saat",
+    "name": "İkizler Saat",
+    "placeType": "STORE",
+    "categoryIds": [
+      "F65uoaGDFb"
+    ],
+    "categoryNames": [
+      "Takı/Aksesuar"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/e1c8277f-a9dc-4c3e-84e6-a13a2d6db1f3.png?1772002310017",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE3_store_12"
+    ],
+    "floorNos": [
+      -3
+    ],
+    "nodeIds": [
+      "NsOACIpBYgO"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_5GiW3LBFJo",
+    "externalId": "5GiW3LBFJo",
+    "slug": "ipekyol",
+    "name": "İpekyol",
+    "placeType": "STORE",
+    "categoryIds": [
+      "K6iiYNl39w"
+    ],
+    "categoryNames": [
+      "Kadın Giyim"
+    ],
+    "logoUrl": "https://ams3.digitaloceanspaces.com/cinebrand/images/brand/brand_logo/756a3ce7-8750-49db-9f06-e23029d32c40.png?1690203859032",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_store_11A"
+    ],
+    "floorNos": [
+      0
+    ],
+    "nodeIds": [
+      "Ve5J1EBRwYoWc"
+    ],
+    "isEntertainment": false,
+    "isSoon": false,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_K2BSB0XoY0",
+    "externalId": "K2BSB0XoY0",
+    "slug": "atm-ffexhhhyni",
+    "name": "ATM",
+    "placeType": "ATM",
+    "categoryIds": [],
+    "categoryNames": [],
+    "logoUrl": "https://ronesans.fra1.digitaloceanspaces.com/images/service/service_logo/main/752f2dda-0ac0-4ceb-b42c-e8b385082515.png?1736339954202?1736339954202",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE3_atm_01",
+      "KE3_atm_02",
+      "KE3_atm_03",
+      "KE3_atm_04",
+      "KE3_atm_05",
+      "KE3_atm_11"
+    ],
+    "floorNos": [
+      -3
+    ],
+    "nodeIds": [],
+    "description": {
+      "tr": "C Lobi P1 Otopark:       *  DenizBank     *  Garanti BBVA     *  VakıfBank      A Lobi P1 Otopark:       *  Akbank     *  Albaraka     *  QNB     *  T&uuml;rkiye İş Bankası     *  Yapı Kredi",
+      "en": "C Lobi P1 Otopark:       *  DenizBank     *  Garanti BBVA     *  VakıfBank      A Lobi P1 Otopark:       *  Akbank     *  Albaraka     *  QNB     *  T&uuml;rkiye İş Bankası     *  Yapı Kredi"
+    },
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_wNwmlepOSO",
+    "externalId": "wNwmlepOSO",
+    "slug": "family-wc",
+    "name": "Aile WC",
+    "placeType": "RESTROOM",
+    "categoryIds": [],
+    "categoryNames": [],
+    "logoUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/service/service_logo/main/cec2cf21-e1f1-4abd-8404-9b2574234e81.png?1754379648089?1754379648089",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [],
+    "floorNos": [],
+    "nodeIds": [],
+    "description": {
+      "tr": "",
+      "en": ""
+    },
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "partial"
+  },
+  {
+    "placeId": "place_uQKIlHloCW",
+    "externalId": "uQKIlHloCW",
+    "slug": "baby-stroller-rnuu63gu4q",
+    "name": "Bebek Arabası",
+    "placeType": "SERVICE_POINT",
+    "categoryIds": [],
+    "categoryNames": [],
+    "logoUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/service/service_logo/main/c7206b3d-7097-4fed-9fca-523178f87c73.png?1754379244672?1754379244672",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_info_01"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [],
+    "description": {
+      "tr": "",
+      "en": ""
+    },
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_nLn7VbhrZB",
+    "externalId": "nLn7VbhrZB",
+    "slug": "baby-care-room-vtjkxlnxhu",
+    "name": "Bebek Bakım Odası",
+    "placeType": "BABY_CARE",
+    "categoryIds": [],
+    "categoryNames": [],
+    "logoUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/service/service_logo/main/40517e7f-5908-4bcd-97f4-a484e8993849.png?1754379627634?1754379627634",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_babycare_02",
+      "KE1_babycare_01",
+      "KE1_babycare_03",
+      "KE1_babycare_02",
+      "KE2_babycare_01",
+      "KE2_babycare_02",
+      "KE2_babycare_03"
+    ],
+    "floorNos": [
+      -2,
+      -1,
+      0
+    ],
+    "nodeIds": [],
+    "description": {
+      "tr": "Bebek Bakım Odası",
+      "en": "Bebek Bakım Odası"
+    },
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place__SwfsGSTr7",
+    "externalId": "_SwfsGSTr7",
+    "slug": "information-desk-icyh814b-rf",
+    "name": "Danışma",
+    "placeType": "INFORMATION",
+    "categoryIds": [],
+    "categoryNames": [],
+    "logoUrl": "https://ronesans.fra1.digitaloceanspaces.com/images/service/service_logo/main/f63e1c16-4f15-4fa9-b998-f45288dfff45.png?1736340033844?1736340033844",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_info_01"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [],
+    "description": {
+      "tr": "",
+      "en": ""
+    },
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_t5hfvBRS_P",
+    "externalId": "t5hfvBRS_P",
+    "slug": "easypoint-fsng23ch-xw",
+    "name": "EasyPoint",
+    "placeType": "SERVICE_POINT",
+    "categoryIds": [],
+    "categoryNames": [],
+    "logoUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/service/service_logo/main/827ded76-9fbb-4fa0-a030-bd8227cff4a2.png?1761202817343?1761202817343",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [],
+    "floorNos": [],
+    "nodeIds": [],
+    "description": {
+      "tr": "",
+      "en": ""
+    },
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "partial"
+  },
+  {
+    "placeId": "place_BqUQn6dami",
+    "externalId": "BqUQn6dami",
+    "slug": "electric-vehicle-charging-station",
+    "name": "Elektrikli Araç Şarj İstasyonu",
+    "placeType": "SERVICE_POINT",
+    "categoryIds": [],
+    "categoryNames": [],
+    "logoUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/service/service_logo/main/fcecbe05-5ae0-4c2a-9339-b8654305e091.png?1754379700413?1754379700413",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [],
+    "floorNos": [],
+    "nodeIds": [],
+    "description": {
+      "tr": "",
+      "en": ""
+    },
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "partial"
+  },
+  {
+    "placeId": "place_AOijNJUHkL",
+    "externalId": "AOijNJUHkL",
+    "slug": "disabled-chair",
+    "name": "Engelli Sandalyesi",
+    "placeType": "SERVICE_POINT",
+    "categoryIds": [],
+    "categoryNames": [],
+    "logoUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/service/service_logo/main/01982995-b5f8-4844-bcee-35bc20a305d2.png?1754379557106?1754379557106",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE2_info_01"
+    ],
+    "floorNos": [
+      -2
+    ],
+    "nodeIds": [],
+    "description": {
+      "tr": "",
+      "en": ""
+    },
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_AwT6nxn7zy",
+    "externalId": "AwT6nxn7zy",
+    "slug": "disabled-wc-15ckjhbxie",
+    "name": "Engelli WC",
+    "placeType": "RESTROOM",
+    "categoryIds": [],
+    "categoryNames": [],
+    "logoUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/service/service_logo/main/9c45ec73-d6f1-458c-a56c-c986369d1fb7.png?1754379677624?1754379677624",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "K0_disabledwc_02",
+      "KE1_disabledwc_01",
+      "KE1_disabledwc_03",
+      "KE1_disabledwc_02",
+      "KE2_disabledwc_01",
+      "KE2_disabledwc_02",
+      "KE2_disabledwc_03"
+    ],
+    "floorNos": [
+      -2,
+      -1,
+      0
+    ],
+    "nodeIds": [],
+    "description": {
+      "tr": "",
+      "en": ""
+    },
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "placeId": "place_atLMbqI-Pa",
+    "externalId": "atLMbqI-Pa",
+    "slug": "mosque",
+    "name": "Mescit",
+    "placeType": "PRAYER_ROOM",
+    "categoryIds": [],
+    "categoryNames": [],
+    "logoUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/service/service_logo/main/873945e5-1487-48f7-ba0b-892532d0f9a4.png?1754379608160?1754379608160",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [],
+    "floorNos": [],
+    "nodeIds": [],
+    "description": {
+      "tr": "",
+      "en": ""
+    },
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "partial"
+  },
+  {
+    "placeId": "place_ACHqlEnpYc",
+    "externalId": "ACHqlEnpYc",
+    "slug": "parking-payment-point",
+    "name": "Otopark Ödeme Noktası",
+    "placeType": "SERVICE_POINT",
+    "categoryIds": [],
+    "categoryNames": [],
+    "logoUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/service/service_logo/main/3874b14a-3bc9-4d64-94f7-548640dc93b0.png?1754379582442?1754379582442",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [],
+    "floorNos": [],
+    "nodeIds": [],
+    "description": {
+      "tr": "",
+      "en": ""
+    },
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "partial"
+  },
+  {
+    "placeId": "place_K47gzbVAmh",
+    "externalId": "K47gzbVAmh",
+    "slug": "vale",
+    "name": "Vale",
+    "placeType": "VALET",
+    "categoryIds": [],
+    "categoryNames": [],
+    "logoUrl": "https://citypartners.fra1.digitaloceanspaces.com/images/service/service_logo/main/8bcf87ea-949e-4773-9f98-7f9639223b02.png?1754379751776?1754379751776",
+    "facadeUrl": null,
+    "web": null,
+    "phone": null,
+    "email": null,
+    "locationIds": [
+      "KE1_vale_01",
+      "K0_vale_01",
+      "K0_vale_02"
+    ],
+    "floorNos": [
+      -1,
+      0
+    ],
+    "nodeIds": [],
+    "description": {
+      "tr": "",
+      "en": ""
+    },
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "floorId": "metropol_floor_p1",
+    "externalId": "X9R_gBEo_Z",
+    "buildingId": "metropol_istanbul",
+    "levelNo": -3,
+    "name": "P1",
+    "mapAsset": "assets/maps/metropol_istanbul/floor_p1.svg",
+    "width": 3500,
+    "height": 1500,
+    "viewBox": "0 0 3500 1500",
+    "metersPerUnit": 0.17003,
+    "locationCount": 17,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "floorId": "metropol_floor_zemin",
+    "externalId": "tkRyf01LN-",
+    "buildingId": "metropol_istanbul",
+    "levelNo": -2,
+    "name": "ZEMİN KAT",
+    "mapAsset": "assets/maps/metropol_istanbul/floor_zemin.svg",
+    "width": 3500,
+    "height": 1500,
+    "viewBox": "0 0 3500 1500",
+    "metersPerUnit": 0.17003,
+    "locationCount": 92,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "floorId": "metropol_floor_1kat",
+    "externalId": "65nxN57fj0",
+    "buildingId": "metropol_istanbul",
+    "levelNo": -1,
+    "name": "1.KAT",
+    "mapAsset": "assets/maps/metropol_istanbul/floor_1kat.svg",
+    "width": 3500,
+    "height": 1500,
+    "viewBox": "0 0 3500 1500",
+    "metersPerUnit": 0.17003,
+    "locationCount": 74,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  },
+  {
+    "floorId": "metropol_floor_2kat",
+    "externalId": "M-TKF4QU3M",
+    "buildingId": "metropol_istanbul",
+    "levelNo": 0,
+    "name": "2.KAT",
+    "mapAsset": "assets/maps/metropol_istanbul/floor_2kat.svg",
+    "width": 3500,
+    "height": 1500,
+    "viewBox": "0 0 3500 1500",
+    "metersPerUnit": 0.17003,
+    "locationCount": 52,
+    "source": "mallframe:gateway:s4SAJYqxl",
+    "verificationStatus": "verified"
+  }
+]

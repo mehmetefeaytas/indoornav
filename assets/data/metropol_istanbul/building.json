@@ -1,0 +1,31 @@
+{
+  "buildingId": "metropol_istanbul",
+  "externalId": "ny-K4XUKeG",
+  "gatewayId": "s4SAJYqxl",
+  "name": "Metropol İstanbul AVM",
+  "nameMallframe": "Metropol Mall",
+  "address": "Atatürk Mahallesi Ataşehir Bulvarı, Ertuğrul Gazi Sokak, 34758 Ataşehir/İstanbul",
+  "phone": "0850 255 25 52",
+  "email": "info@metropolistanbul.com",
+  "latitude": 40.994107013801546,
+  "longitude": 29.12276032912271,
+  "openingHours": "10:00-22:00",
+  "transport": {
+    "metro": "M5 (Üsküdar/Samandıra)",
+    "buses": [
+      "13",
+      "19EK",
+      "10A",
+      "14ŞB",
+      "16M",
+      "19E"
+    ]
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/metropolistanbul.avm/",
+    "facebook": "https://www.facebook.com/metropolistanbul.tr/"
+  },
+  "source": "mallframe:gateway:s4SAJYqxl + metropolistanbul.com/iletisim",
+  "verificationStatus": "verified",
+  "dataUpdatedAt": "2026-03-31T11:48:53.066Z"
+}

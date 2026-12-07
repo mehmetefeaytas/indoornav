@@ -7,10 +7,11 @@ Uçak modunda çalışır: çalışma zamanında **tek bir ağ isteği yoktur**.
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3.12-0175C2?logo=dart&logoColor=white)](https://dart.dev)
-[![Tests](https://img.shields.io/badge/tests-90%20%2F%20100%20passing-2ea44f)](#-kalite-güvencesi)
+[![Tests](https://img.shields.io/badge/tests-90%2F90%20passing-2ea44f)](#-kalite-güvencesi)
 [![Platform](https://img.shields.io/badge/platform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white)](#-indirme)
 [![Offline](https://img.shields.io/badge/runtime%20network-zero%20requests-1B9C4B)](#-neden-çevrimdışı)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Release](https://img.shields.io/badge/release-v1.2.1-062A6B)](https://github.com/mehmetefeaytas/indoornav/releases)
 
 <p align="center">
   <img src="docs/screenshots/01_home.png" width="200" alt="Keşfet ekranı" />

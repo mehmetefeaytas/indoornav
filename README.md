@@ -28,7 +28,7 @@ Uçak modunda çalışır: çalışma zamanında **tek bir ağ isteği yoktur**.
 |---|---|
 | **Android APK** | [**indoornav-1.2.1.apk**](https://github.com/mehmetefeaytas/indoornav/releases/latest/download/indoornav-1.2.1.apk) — 66 MB · Android 7.0+ (API 24) |
 | **Tüm sürümler** | [Releases](https://github.com/mehmetefeaytas/indoornav/releases) |
-| **iOS** | TestFlight (dahili grup) — sürüm 1.2.1, build 7 · `IN_BETA_TESTING`. Kaynak koddan derlenebilir; bkz. [iOS derlemesi](#ios-derlemesi) |
+| **iOS** | TestFlight (dahili grup) — sürüm 1.2.1, build 8 · `IN_BETA_TESTING`. Kaynak koddan derlenebilir; bkz. [iOS derlemesi](#ios-derlemesi) |
 | **Belgeler** | [Proje raporu (PDF)](docs/teslim/Indoornav_Final_Projesi_Cevap_Kagidi.pdf) · [Sunum](docs/teslim/Indoornav_Final_Projesi_Sunum_241041103_MehmetEfeAytas.pdf) |
 
 <p align="center">
@@ -211,7 +211,7 @@ istek yapmaz; ağ yalnızca veri hattında (geliştirme sırasında) kullanılı
 | `validate_dataset.mjs` | 38 kontrol · 0 başarısız |
 | Gerçek rota örneği | Adidas → 1401 Coffee · 343,8 m · 4 dk 36 sn · 17 adım |
 | Dört kat | P1 → 2. Kat · 223,5 m · 21 adım · 1 dikey geçiş |
-| APK | 66 MB · `versionCode 7` · `versionName 1.2.1` · Android 7.0+ |
+| APK | 66 MB · `versionCode 8` · `versionName 1.2.1` · Android 7.0+ |
 
 Ekran görüntüleri otomatik üretilir (`flutter test test/screenshots/render_screens_test.dart`),
 yani README'deki görseller her zaman güncel koddan gelir.

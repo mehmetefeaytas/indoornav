@@ -125,9 +125,12 @@ class AppState extends ChangeNotifier {
       places = await repo.allPlaces();
       entrances = await repo.loadEntrances();
       graph = await repo.loadGraph();
-      metersPerUnit = floors.firstWhere((f) => f.metersPerUnit != null,
-              orElse: () => floors.first)
-          .metersPerUnit;
+      metersPerUnit = floors.isEmpty
+          ? null
+          : floors
+              .firstWhere((f) => f.metersPerUnit != null,
+                  orElse: () => floors.first)
+              .metersPerUnit;
       _buildLocationMeta();
       await _loadLogos();
       ready = true;

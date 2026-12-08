@@ -7,11 +7,11 @@ Uçak modunda çalışır: çalışma zamanında **tek bir ağ isteği yoktur**.
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.44-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
 [![Dart](https://img.shields.io/badge/Dart-3.12-0175C2?logo=dart&logoColor=white)](https://dart.dev)
-[![Tests](https://img.shields.io/badge/tests-90%2F90%20passing-2ea44f)](#-kalite-güvencesi)
+[![Tests](https://img.shields.io/badge/tests-94%2F94%20passing-2ea44f)](#-kalite-güvencesi)
 [![Platform](https://img.shields.io/badge/platform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white)](#-indirme)
 [![Offline](https://img.shields.io/badge/runtime%20network-zero%20requests-1B9C4B)](#-neden-çevrimdışı)
 [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-orange)](LICENSE)
-[![Release](https://img.shields.io/badge/release-v1.2.1-062A6B)](https://github.com/mehmetefeaytas/indoornav/releases)
+[![Release](https://img.shields.io/badge/release-v1.2.2-062A6B)](https://github.com/mehmetefeaytas/indoornav/releases)
 
 <p align="center">
   <img src="docs/screenshots/01_home.png" width="200" alt="Keşfet ekranı" />
@@ -26,17 +26,17 @@ Uçak modunda çalışır: çalışma zamanında **tek bir ağ isteği yoktur**.
 
 | | |
 |---|---|
-| **Android APK** | [**indoornav-1.2.1.apk**](https://github.com/mehmetefeaytas/indoornav/releases/latest/download/indoornav-1.2.1.apk) — 66 MB · Android 7.0+ (API 24) |
+| **Android APK** | [**indoornav-1.2.2.apk**](https://github.com/mehmetefeaytas/indoornav/releases/latest/download/indoornav-1.2.2.apk) — 66 MB · Android 7.0+ (API 24) |
 | **Tüm sürümler** | [Releases](https://github.com/mehmetefeaytas/indoornav/releases) |
-| **iOS** | TestFlight (dahili grup) — sürüm 1.2.1, build 8 · `IN_BETA_TESTING`. Kaynak koddan derlenebilir; bkz. [iOS derlemesi](#ios-derlemesi) |
+| **iOS** | TestFlight (dahili grup) — sürüm 1.2.2, build 9 · `IN_BETA_TESTING`. Kaynak koddan derlenebilir; bkz. [iOS derlemesi](#ios-derlemesi) |
 | **Belgeler** | [Proje raporu (PDF)](docs/teslim/Indoornav_Final_Projesi_Cevap_Kagidi.pdf) · [Sunum](docs/teslim/Indoornav_Final_Projesi_Sunum_241041103_MehmetEfeAytas.pdf) |
 
 <p align="center">
-  <a href="https://github.com/mehmetefeaytas/indoornav/releases/latest/download/indoornav-1.2.1.apk">
+  <a href="https://github.com/mehmetefeaytas/indoornav/releases/latest/download/indoornav-1.2.2.apk">
     <img src="docs/github/apk_qr.png" width="190" alt="APK indirme QR kodu" />
   </a>
   <br />
-  <sub><b>Telefonla okut → APK indir</b><br />veya <a href="https://github.com/mehmetefeaytas/indoornav/releases/latest/download/indoornav-1.2.1.apk">bağlantıya dokun</a></sub>
+  <sub><b>Telefonla okut → APK indir</b><br />veya <a href="https://github.com/mehmetefeaytas/indoornav/releases/latest/download/indoornav-1.2.2.apk">bağlantıya dokun</a></sub>
 </p>
 
 > APK, hobi geliştirme anahtarıyla imzalanmıştır (Play Store dağıtımı için kendi
@@ -124,7 +124,7 @@ Aynı rotada A*, Dijkstra'nın ziyaret ettiği düğümlerin ~%2'siyle sonuca ul
 git clone https://github.com/mehmetefeaytas/indoornav.git
 cd indoornav
 flutter pub get
-flutter test                 # 90 test
+flutter test                 # 94 test
 flutter run                  # cihaz / emülatör
 flutter build apk --release  # çıktı: build/app/outputs/flutter-apk/app-release.apk
 ```
@@ -207,11 +207,20 @@ istek yapmaz; ağ yalnızca veri hattında (geliştirme sırasında) kullanılı
 | Kanıt | Sonuç |
 |---|---|
 | `dart analyze` | No issues found |
-| `flutter test` | **90/90** (algoritma, DB, gerçek veri, SVG, poligon, adım, giriş, ses, QR, widget) |
+| `flutter test` | **94/94** (algoritma, DB, gerçek veri, SVG, poligon, adım, giriş, ses, QR, widget) |
 | `validate_dataset.mjs` | 38 kontrol · 0 başarısız |
 | Gerçek rota örneği | Adidas → 1401 Coffee · 343,8 m · 4 dk 36 sn · 17 adım |
 | Dört kat | P1 → 2. Kat · 223,5 m · 21 adım · 1 dikey geçiş |
-| APK | 66 MB · `versionCode 8` · `versionName 1.2.1` · Android 7.0+ |
+| APK | 66 MB · `versionCode 9` · `versionName 1.2.2` · Android 7.0+ |
+
+**1.2.2'de düzeltilen açılış hatası:** 1.2.1'de bazı cihazlarda uygulama açılışta
+sonsuz yükleme ekranında kalıyordu. İki neden vardı ve ikisi de regresyon testiyle
+kilitlendi: (1) alt sekmeli kabuk, veri hazır olmadan harita ekranını kuruyor ve boş
+kat listesinde `floors.first` çöküyordu — artık veri gelene kadar iskelet gösterilir;
+(2) 1.2.0 → 1.2.1 yükseltmesinde `entrances` tablosu boşken tablolar temizlenmeden
+yeniden içe aktarma deneniyor ve `UNIQUE constraint failed` alınıyordu — artık içe
+aktarmadan önce tablolar boşaltılır. İlgili testler:
+`test/map/map_screen_before_data_test.dart`, `test/database/upgrade_v1_to_v2_test.dart`.
 
 Ekran görüntüleri otomatik üretilir (`flutter test test/screenshots/render_screens_test.dart`),
 yani README'deki görseller her zaman güncel koddan gelir.

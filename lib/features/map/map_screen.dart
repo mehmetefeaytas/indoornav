@@ -62,15 +62,20 @@ class _MapScreenState extends State<MapScreen> {
   @override
   void didUpdateWidget(covariant MapScreen oldWidget) {
     super.didUpdateWidget(oldWidget);
-    if (oldWidget.state.currentFloorNo != widget.state.currentFloorNo) {
+    // Veri sonradan yüklendiğinde (floors boş → dolu) ilk katı çiz.
+    if (oldWidget.state.currentFloorNo != widget.state.currentFloorNo ||
+        (_mapData == null && widget.state.floors.isNotEmpty)) {
       _loadFloor();
     }
   }
 
+  /// Veri hazır değilken `floors` boştur; bu durumda hiçbir şey yükleme.
   Future<void> _loadFloor() async {
-    final floor = widget.state.floors.firstWhere(
+    final floors = widget.state.floors;
+    if (floors.isEmpty) return;
+    final floor = floors.firstWhere(
       (f) => f.levelNo == widget.state.currentFloorNo,
-      orElse: () => widget.state.floors.first,
+      orElse: () => floors.first,
     );
     final data = await FloorMapCache.loadAsset(floor.mapAsset);
     if (mounted) setState(() => _mapData = data);
@@ -79,6 +84,25 @@ class _MapScreenState extends State<MapScreen> {
   @override
   Widget build(BuildContext context) {
     final s = widget.state;
+    if (s.floors.isEmpty) {
+      // Açılışta veri henüz yüklenmemiş (veya yükleme başarısız) — iskelet
+      // göstermek yerine boş bir gövde döndür ki uygulama açılabilsin.
+      return Scaffold(
+        appBar: AppBar(
+          automaticallyImplyLeading: !widget.embedded,
+          title: const Text('Kat Planı'),
+        ),
+        body: Center(
+          child: s.loadError != null
+              ? Padding(
+                  padding: const EdgeInsets.all(24),
+                  child: Text('Veri yüklenemedi: ${s.loadError}',
+                      textAlign: TextAlign.center),
+                )
+              : const CircularProgressIndicator(),
+        ),
+      );
+    }
     final floor = s.floors.firstWhere(
       (f) => f.levelNo == s.currentFloorNo,
       orElse: () => s.floors.first,

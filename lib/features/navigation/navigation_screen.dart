@@ -134,9 +134,11 @@ class _NavigationScreenState extends State<NavigationScreen> {
   }
 
   Future<void> _loadFloor() async {
-    final floor = s.floors.firstWhere(
+    final floors = s.floors;
+    if (floors.isEmpty) return;
+    final floor = floors.firstWhere(
       (f) => f.levelNo == s.currentFloorNo,
-      orElse: () => s.floors.first,
+      orElse: () => floors.first,
     );
     final data = await FloorMapCache.loadAsset(floor.mapAsset);
     if (mounted) setState(() => _mapData = data);

@@ -58,8 +58,31 @@ class DatabaseService {
       await _refreshMetadataIfChanged(db, bundle);
       return false; // içe aktarma yapılmadı — mevcut veri korundu
     }
+    // Yeniden içe aktarmadan önce tablolar boşaltılmalı: aksi hâlde birincil
+    // anahtarlar çakışır (v1 → v2 yükseltmesinde UNIQUE constraint hatası).
+    if (count > 0) await _clearAll(db);
     await ImportService.importAll(db, bundle);
     return true; // ilk içe aktarma yapıldı
+  }
+
+  static const _tables = [
+    'entrances',
+    'qr_locations',
+    'dataset_metadata',
+    'map_assets',
+    'places',
+    'edges',
+    'nodes',
+    'floors',
+    'buildings',
+  ];
+
+  Future<void> _clearAll(Database db) async {
+    await db.transaction((txn) async {
+      for (final t in _tables) {
+        await txn.delete(t);
+      }
+    });
   }
 
   Future<void> _refreshMetadataIfChanged(Database db, DatasetBundle bundle) async {
@@ -69,21 +92,7 @@ class DatabaseService {
     final dbGenerated = row.isEmpty ? null : row.first['value'] as String?;
     if (dbGenerated == null || (bundledGenerated != null && bundledGenerated != dbGenerated)) {
       // yeni veri seti sürümü: tabloları tazele (idempotent yeniden import)
-      await db.transaction((txn) async {
-        for (final t in [
-          'entrances',
-          'qr_locations',
-          'dataset_metadata',
-          'map_assets',
-          'places',
-          'edges',
-          'nodes',
-          'floors',
-          'buildings'
-        ]) {
-          await txn.delete(t);
-        }
-      });
+      await _clearAll(db);
       await ImportService.importAll(db, bundle);
     }
   }
@@ -91,21 +100,7 @@ class DatabaseService {
   /// Sıfırlama (geliştirme/test amaçlı).
   Future<void> reset() async {
     final db = await database;
-    await db.transaction((txn) async {
-      for (final t in [
-        'entrances',
-        'qr_locations',
-        'dataset_metadata',
-        'map_assets',
-        'places',
-        'edges',
-        'nodes',
-        'floors',
-        'buildings'
-      ]) {
-        await txn.delete(t);
-      }
-    });
+    await _clearAll(db);
   }
 
   Future<void> close() async {

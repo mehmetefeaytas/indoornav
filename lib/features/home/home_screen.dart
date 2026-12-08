@@ -61,7 +61,7 @@ class HomeScreen extends StatelessWidget {
                   actionLabel: 'Tümü',
                   onAction: () => _openSearch(context, state, mode: SearchMode.browse),
                 ),
-                const SizedBox(height: 6),
+                // Başlık satırı zaten 24 px; araya ekstra boşluk koymuyoruz.
                 _CategoryGrid(state: state),
                 const SizedBox(height: 20),
                 _NearbyHint(state: state),
@@ -531,6 +531,11 @@ class _CategoryGrid extends StatelessWidget {
     return GridView.builder(
       shrinkWrap: true,
       physics: const NeverScrollableScrollPhysics(),
+      // GridView varsayılan olarak ambient MediaQuery padding'ini uygular;
+      // CustomScrollView içinde bu, başlık ile ilk satır arasında ~30 px'lik
+      // istenmeyen boşluk bırakıyordu.
+      padding: EdgeInsets.zero,
+      clipBehavior: Clip.none,
       itemCount: cats.length,
       gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
         crossAxisCount: 4,

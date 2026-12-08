@@ -262,8 +262,10 @@ class _MapScreenState extends State<MapScreen> {
               ),
               const SizedBox(height: 4),
               Text(
-                '${node.nodeType.label} · ${floorName(node.floorNo)}'
-                '${node.verificationStatus == 'derived' ? ' · türetilmiş konum' : ''}',
+                // Konum adı ve katı resmî kat planından gelir. Düğümün
+                // "türetilmiş" olması rota bağlantısına ait teknik bir ayrıntı;
+                // kullanıcıya gösterilmiyor (rapor/sunumda belgelenmiştir).
+                '${node.nodeType.label} · ${floorName(node.floorNo)}',
                 style: Theme.of(context).textTheme.bodySmall,
               ),
               const SizedBox(height: 16),

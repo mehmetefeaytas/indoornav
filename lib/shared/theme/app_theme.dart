@@ -209,11 +209,12 @@ class SectionHeader extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // Başlık ile altındaki içerik arasındaki boşluk, TextButton'un varsayılan
-    // 48 px dokunma alanından geliyordu; satır şişip araya fazladan ~14 px
-    // ekliyordu. Buton 32 px yüksekliğe sıkıştırıldı, başlık satıra ortalandı.
+    // Başlık satırı yalnızca metin kadar yer kaplar: sabit yükseklik ve
+    // TextButton'un 32 px'lik varsayılan yüksekliği, başlık ile altındaki
+    // içerik arasında ~13 px'lik ölü boşluk bırakıyordu. "Tümü" düğmesi
+    // satır yüksekliğini büyütmesin diye 24 px'e sıkıştırıldı.
     return SizedBox(
-      height: 32,
+      height: 24,
       child: Row(
         children: [
           Text(
@@ -230,7 +231,8 @@ class SectionHeader extends StatelessWidget {
               onPressed: onAction,
               style: TextButton.styleFrom(
                 visualDensity: VisualDensity.compact,
-                minimumSize: const Size(44, 32),
+                minimumSize: const Size(40, 24),
+                maximumSize: const Size(double.infinity, 24),
                 tapTargetSize: MaterialTapTargetSize.shrinkWrap,
                 padding: const EdgeInsets.symmetric(horizontal: 10),
                 foregroundColor: AppTheme.primary,

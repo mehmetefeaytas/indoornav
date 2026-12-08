@@ -331,14 +331,34 @@ class _FloorMapViewState extends State<FloorMapView> with TickerProviderStateMix
   }
 
   void _handleTap(Offset local) {
+    final onTap = widget.onTapLocation;
+    if (onTap == null) return;
+    // `local` ZATEN InteractiveViewer'ın çocuk uzayında (parmak olayı
+    // transform'dan geçirilerek geliyor). Bu yüzden yalnızca SVG→çocuk
+    // matrisinin tersi uygulanır. Eskiden burada `_controller` bir kez daha
+    // çarpılıyordu; yakınlaştırma/kaydırma iki kez ters çevrilip dokunuş
+    // kayıyordu (mağaza kutusuna basınca yanlış yer/boşluk açılıyordu).
+    final svgPoint = FloorMapPainter.screenToSvg(
+      _childSize,
+      widget.mapData,
+      local,
+      tilt: _tilt,
+    );
+
+    // 1) Haritadaki mağaza kutusu (taban poligonu) doğrudan isabet edildiyse
+    //    adı gösterilir. Düğüm noktasına 70 birim yakınlık aramak, büyük
+    //    mağazaların ortasına dokununca hiçbir şey açmamasına yol açıyordu.
+    final shape = _shapeAt(svgPoint);
+    if (shape != null) {
+      onTap(_nodeForShape(shape));
+      return;
+    }
+
+    // 2) Boşluğa/koridora dokunuldu: en yakın konum düğümü.
     final graph = widget.graph;
-    if (graph == null || widget.onTapLocation == null) return;
-    // Ekran → çocuk (InteractiveViewer) → SVG. Zoom/kaydırma dahil edilir.
-    final screenToSvgMatrix = _controller.value.clone() *
-        FloorMapPainter.matrixFor(_childSize, widget.mapData, tilt: _tilt);
-    final svgPoint = MatrixUtils.transformPoint(Matrix4.inverted(screenToSvgMatrix), local);
+    if (graph == null) return;
     GraphNode? best;
-    var bestD = 70.0;
+    var bestD = 90.0;
     for (final n in graph.nodesOnFloor(widget.floorNo)) {
       if (!n.isLocationNode) continue;
       final d = (Offset(n.x, n.y) - svgPoint).distance;
@@ -347,7 +367,97 @@ class _FloorMapViewState extends State<FloorMapView> with TickerProviderStateMix
         best = n;
       }
     }
-    if (best != null) widget.onTapLocation!(best);
+    if (best != null) onTap(best);
+  }
+
+  /// Dokunulan noktanın içinde kaldığı en küçük konum poligonu; hiçbirinin
+  /// içinde değilse kenarına yeterince yakın olan en yakın poligon.
+  ///
+  /// Tolerans şart: mağaza kutuları 3500×1500'lik SVG'de 20–60 birim
+  /// genişliğinde olabiliyor ve kullanıcı parmağıyla kenarı ıskalıyor.
+  /// 1 mantıksal piksel ~1,8 SVG birimine denk geldiğinden 40 birim
+  /// yaklaşık 22 px'lik bir dokunma payı demektir.
+  static const double _shapeTolerance = 40;
+
+  LocationShape? _shapeAt(Offset p) {
+    LocationShape? inside;
+    var insideArea = double.infinity;
+    LocationShape? near;
+    var nearDist = _shapeTolerance;
+
+    for (final s in widget.shapes.onFloor(widget.floorNo)) {
+      final b = s.bounds;
+      if (!b.inflate(_shapeTolerance + 2).contains(p)) continue;
+      final area = b.width * b.height;
+      if (_pointInPolygon(p, s.points)) {
+        if (area < insideArea) {
+          inside = s;
+          insideArea = area;
+        }
+      } else {
+        final d = _distanceToPolygon(p, s.points);
+        if (d < nearDist) {
+          nearDist = d;
+          near = s;
+        }
+      }
+    }
+    return inside ?? near;
+  }
+
+  /// Noktanın poligon kenarlarına en kısa uzaklığı.
+  static double _distanceToPolygon(Offset p, List<Offset> pts) {
+    var best = double.infinity;
+    for (var i = 0, j = pts.length - 1; i < pts.length; j = i++) {
+      final d = _distanceToSegment(p, pts[j], pts[i]);
+      if (d < best) best = d;
+    }
+    return best;
+  }
+
+  static double _distanceToSegment(Offset p, Offset a, Offset b) {
+    final ab = b - a;
+    final len2 = ab.dx * ab.dx + ab.dy * ab.dy;
+    if (len2 == 0) return (p - a).distance;
+    var t = ((p.dx - a.dx) * ab.dx + (p.dy - a.dy) * ab.dy) / len2;
+    t = t.clamp(0.0, 1.0);
+    return (p - Offset(a.dx + ab.dx * t, a.dy + ab.dy * t)).distance;
+  }
+
+  static bool _pointInPolygon(Offset p, List<Offset> pts) {
+    var inside = false;
+    for (var i = 0, j = pts.length - 1; i < pts.length; j = i++) {
+      final a = pts[i];
+      final b = pts[j];
+      if ((a.dy > p.dy) != (b.dy > p.dy) &&
+          p.dx < (b.dx - a.dx) * (p.dy - a.dy) / (b.dy - a.dy) + a.dx) {
+        inside = !inside;
+      }
+    }
+    return inside;
+  }
+
+  /// Poligonu temsil eden düğüm: varsa gerçek graf düğümü, yoksa poligonun
+  /// merkezinden türetilmiş bir düğüm (rota seçimi yine mağaza üzerinden
+  /// yapılır, bu düğüm yalnızca ad/kat bilgisini taşır).
+  GraphNode _nodeForShape(LocationShape s) {
+    final graph = widget.graph;
+    if (graph != null) {
+      for (final n in graph.nodesOnFloor(s.floorNo)) {
+        if (n.locationId == s.locationId) return n;
+      }
+    }
+    final c = s.center;
+    return GraphNode(
+      nodeId: 'shape_${s.locationId}',
+      floorNo: s.floorNo,
+      x: c.dx,
+      y: c.dy,
+      nodeType: NodeType.parse(s.placeType ?? 'STORE'),
+      locationId: s.locationId,
+      name: widget.locationTitles[s.locationId],
+      verificationStatus: 'derived',
+    );
   }
 
   List<Widget> _controls({bool dense = false}) {

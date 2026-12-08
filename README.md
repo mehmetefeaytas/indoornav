@@ -28,7 +28,7 @@ Uçak modunda çalışır: çalışma zamanında **tek bir ağ isteği yoktur**.
 |---|---|
 | **Android APK** | [**indoornav-1.2.1.apk**](https://github.com/mehmetefeaytas/indoornav/releases/latest/download/indoornav-1.2.1.apk) — 66 MB · Android 7.0+ (API 24) |
 | **Tüm sürümler** | [Releases](https://github.com/mehmetefeaytas/indoornav/releases) |
-| **iOS** | TestFlight (dahili grup). Kaynak koddan derlenebilir; bkz. [iOS derlemesi](#ios-derlemesi) |
+| **iOS** | TestFlight (dahili grup) — sürüm 1.2.1, build 7 · `IN_BETA_TESTING`. Kaynak koddan derlenebilir; bkz. [iOS derlemesi](#ios-derlemesi) |
 | **Belgeler** | [Proje raporu (PDF)](docs/teslim/Indoornav_Final_Projesi_Cevap_Kagidi.pdf) · [Sunum](docs/teslim/Indoornav_Final_Projesi_Sunum_241041103_MehmetEfeAytas.pdf) |
 
 <p align="center">
